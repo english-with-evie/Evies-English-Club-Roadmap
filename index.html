@@ -540,6 +540,1476 @@ L10N.en = { name:'English', code:'en-GB', dir:'ltr', ui:{
   noResult:'No island by that name…', cart2:'Study Roadmap', cart3:'from the countryside to the city',
   keys:['bridge to the next stage (arrows show the way)', 'crossing the rough waters by boat', 'two-way bridge', 'fly by plane'] } };
 
+L10N.es = { name:'Español', code:'es', dir:'ltr',
+ ui:{
+  sub:'hoja de ruta de estudio', search:'Buscar islas…  ( / )', visited:'visitadas', seen:'visitada', wholeMap:'Mapa completo', guide:'Guía', back:'Atrás', trail:'Recorrido:',
+  legend:'Leyenda del mapa', islands:'ISLAS', routes:'RUTAS', mmcap:'haz clic para ver el mapa completo',
+  focus:'Enfoque', aim:'Objetivo', remember:'Recuerda', skoolTab:'En el Skool', skoolLead:'Las partes más útiles del Skool para esta parada:',
+  onward:'Rutas hacia delante', leading:'Rutas que llegan aquí', endPath:'Este es el final de este camino.', start:'Aquí empieza el viaje.', endMap:'Has llegado al final de la hoja de ruta. ¡Disfruta de las vistas!',
+  kind:{ level:'Isla', path:'Isla de camino', storm:'Islote rocoso en aguas turbulentas' },
+  bySea:'en barco, por aguas turbulentas', byPlane:'en avión', choose:'elige tu camino',
+  toastNew:'Nueva isla: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>¡Aguas turbulentas!</b> Aquí el progreso parece más lento. Confía en que está funcionando.', toastAll:'<b>¡Has visitado todas las islas!</b> Ya has visto toda la hoja de ruta.',
+  introTitle:'Tu viaje con el inglés', introSub:'Hoja de ruta y plan de estudio de Evie’s English Club', introLine:'Haz clic en cada isla para avanzar por los niveles.', begin:'Empieza en el Nivel 1', seeMap:'Ver el mapa completo',
+  noResult:'No hay ninguna isla con ese nombre…', cart2:'Hoja de ruta', cart3:'del campo a la ciudad',
+  keys:['puente a la siguiente etapa (las flechas indican el camino)', 'cruzar las aguas turbulentas en barco', 'puente de doble sentido', 'viajar en avión'] },
+ edges:{ 'l1>l2':'Entender inglés\nsin subtítulos', 'l2>l3':'contenido para estudiantes\nal 95%', 'l3>plat':'el salto al\ncontenido nativo', 'plat>l4':'Intenta mantener\nla motivación alta', 'casual>trop':'Toma un avión a\nuna isla tropical', 'biz>casual':'El inglés de negocios y el informal\nson importantes' },
+ nodes:{
+  l1:{ label:'Nivel 1', cefr:'Aproximadamente A2', place:'El campo',
+   focus:'Escucha MUCHÍSIMO material para estudiantes sin subtítulos.',
+   aim:'Entender inglés sin subtítulos, y que te entiendan.',
+   tabs:[
+    { t:'Dónde estás', ul:[
+     'Probablemente estudiaste inglés en el colegio, así que tu punto fuerte es seguramente la <b>lectura</b>, y entiendes bastante gramática inglesa.',
+     'Sin embargo, te cuesta <b>entender inglés sin subtítulos</b>, ya sea en tu lengua materna o en inglés. Incluso los vídeos para estudiantes en YouTube o Bilibili (como los de Evie) pueden ser un reto, y si quitas los subtítulos, entiendes menos del 80% de lo que ves.',
+     'Si hablas, puedes tratar <b>temas sencillos con frases sencillas</b>. Puedes presentarte y decir de dónde eres, y te sientes más seguro con verbos como ‘to go’, ‘to be’ y ‘to like’.',
+     'Tu cerebro suele estar <b>traduciendo desde tu lengua materna</b> al inglés cuando hablas o escuchas. Por eso a menudo te bloqueas cuando hablas con otra persona: no entiendes lo que dice y no se te ocurren las palabras adecuadas.' ] },
+    { t:'Qué hacer', ul:[
+     '<b>Escucha MUCHÍSIMO</b> material para estudiantes <b>sin subtítulos</b>, aunque solo entiendas el 60% de lo que oyes. En esta etapa, nuestro objetivo número uno es desarrollar la parte de nuestro cerebro que piensa en inglés y separarla de nuestra lengua materna. Ver contenido en inglés con subtítulos es un poco como montar en bici con ruedines. Puede hacerlo más fácil, pero en el mundo real no hay subtítulos. ¡Necesitas ganar confianza sin ellos! ¡Esto es muy importante!',
+     '<b>Pon un temporizador</b> de al menos 1 hora al día, idealmente 2. Escucha <b>sin subtítulos</b>, porque nos estamos centrando en desarrollar la parte del cerebro que piensa en inglés para ayudarte en las conversaciones.',
+     '<b>Busca vídeos hechos para estudiantes de inglés</b> (mira la lista de creadores). Los vídeos de cocina, los vlogs y los vídeos de videojuegos serán los más fáciles. En esta etapa, evita los pódcasts o los vídeos en los que una persona solo habla sin hacer nada visual, porque son más difíciles.',
+     '<b>Practica hablar</b>, pero sobre todo contigo mismo. Empieza a ganar confianza y fluidez. Usa los temas semanales cada semana y di tus respuestas en voz alta. No analices demasiado tus errores ni te preocupes demasiado por la gramática – la gramática no es tan importante, y nuestro objetivo es hablar sin bloquearte.' ],
+     tip:'<b>Ponte a prueba:</b> una buena forma de ver tu progreso es buscar un pódcast para estudiantes (yo tengo uno), escuchar un episodio y ver cuánto entiendes. Apunta el % que entiendes sin subtítulos. Sigue este plan de estudio y vuelve a escuchar el pódcast después de 1 mes para ver si entiendes más.' } ],
+   skool:[['Listening practice course', 'sobre todo los vlogs y los vídeos de YouTube'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Nivel 2', cefr:'Aproximadamente A2 alto, B1 bajo', place:'El pueblo',
+   focus:'Sigue escuchando, y escuchando MUCHÍSIMO.',
+   aim:'Entender el 95% del contenido para estudiantes y sentirte muy cómodo con él.',
+   tabs:[
+    { t:'Dónde estás', ul:[
+     'Es muy parecido al nivel anterior, pero ahora estás desarrollando más <b>instinto para el inglés</b>.',
+     'Entiendes los vídeos hechos para estudiantes <b>en torno a un 80% sin subtítulos</b>, y cada vez te sientes más seguro con los pódcasts para estudiantes de inglés. Puedes entenderlos si te concentras en ellos.',
+     'Hablar te resulta <b>más fácil cuando estás solo</b>, pero todavía te bloqueas cuando conoces a alguien en la vida real. Sientes que tu cerebro lo olvida todo y no puedes hablar.',
+     'Charlar con la gente puede ser muy desmotivador en esta etapa.' ] },
+    { t:'Qué hacer', p:[ 'No te agobies, y ten claro que vas por muy buen camino y que lo estás haciendo muy bien.' ], ul:[
+     '<b>Sigue escuchando, y escuchando MUCHÍSIMO.</b> Usa muchos pódcasts mientras haces otras cosas.',
+     '<b>Sigue sin preocuparte demasiado por la gramática</b> ni por corregir tus errores – simplemente escucha, escucha y escucha.',
+     '<b>Sigue hablando contigo mismo</b> cada semana, usando las preguntas de los temas semanales.',
+     'Sigue así hasta que entiendas el <b>95% del contenido para estudiantes</b> y te sientas muy cómodo con él.' ] } ],
+   skool:[['Listening practice course', 'sobre todo los episodios del pódcast'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Nivel 3', cefr:'Aproximadamente B1 alto', place:'El pueblo con mercado',
+   focus:'Da el salto del contenido para estudiantes al contenido nativo más fácil.',
+   aim:'Entender a Evie hablando ‘a velocidad nativa’ en los episodios de su pódcast sin ningún problema.',
+   tabs:[
+    { t:'Dónde estás', ul:[
+     'En esta etapa, <b>el contenido para estudiantes no es ningún problema</b> para ti, incluso sin subtítulos. Entiendes el inglés cuando está adaptado para estudiantes o se habla con claridad.',
+     'Entiendes a alguien que te habla y <b>puedes responder</b>. Cometerás muchos errores, y sonará peor que cuando hablas contigo mismo, pero puedes contestar.',
+     'Te sientes seguro sobre todo con <b>estructuras sencillas</b> y con el presente y el pasado.',
+     'Cuando preparas tu respuesta, también puedes usar otros tiempos verbales, como el condicional, pero requiere concentración y preparación y no te sale del todo natural.' ] },
+    { t:'Qué hacer', groups:[
+     { h:'Hablar', ul:[
+      'Tienes que seguir ganando confianza al hablar, y empezar a hacerlo de forma <b>más intencionada</b>.',
+      'Sigue hablando contigo mismo cada día sin grabarte, pero también <b>empieza a grabarte</b> cuando hablas.',
+      'Plantéate unirte a nuestros <b>eventos de conversación</b>, aunque probablemente tendrás que preparar tus respuestas antes para sentirte seguro.' ] },
+     { h:'Escuchar', ul:[
+      'Escuchar debería seguir siendo una parte <b>ENORME</b> de tu tiempo. Pero ahora deberías dar el salto: dejar el contenido para estudiantes y escuchar <b>contenido nativo más fácil</b>.',
+      'Los realities como los de citas, los vlogs de youtubers, las rutinas de maquillaje y los vídeos de videojuegos te resultarán más fáciles.',
+      'Si hablas un idioma que comparte palabras con el inglés (como una lengua romance), puede que también entiendas documentales y contenido científico.',
+      'Te costará, pero intenta ir más allá del contenido para estudiantes y pasar a contenido más complejo.' ] },
+     { h:'Leer', ul:[
+      'En esta etapa, leer es <b>MUY IMPORTANTE</b>, porque te ayudará a mejorar tu gramática y ampliar tu vocabulario.',
+      'Los libros más fáciles para estudiantes, como <i>The Curious Incident of the Dog in the Night-Time</i>, serán los mejores para ti.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'La meseta\nintermedia', cefr:'Aproximadamente entre B1 y B2', place:'Aguas turbulentas',
+   focus:'Busca contenido que te guste, sobre cualquier tema, y sigue intentándolo.',
+   aim:'¡Mantén el optimismo centrándote en lo que SÍ puedes hacer!',
+   tabs:[
+    { t:'Por qué se hace difícil', ul:[
+     'Como estás pasando del contenido para estudiantes al contenido nativo, puede ser un <b>gran choque</b>.',
+     'En las primeras etapas del inglés, se avanza más rápido. En este punto, el progreso será más lento y sentirás que nada funciona. <b>CONFÍA en que sí funciona.</b>',
+     'Una de las cosas que más te costará es que el contenido nativo usa muchos más <b>phrasal verbs y expresiones</b> que no conoces. No pasa nada, te acostumbrarás, pero será el mayor choque entre el contenido para estudiantes y el contenido nativo.',
+     '<b>El mayor error que comete la gente es abandonar en este punto.</b> Mucha gente siente que lleva tanto tiempo estudiando que ya no debería costarle. Lo siento, ¡va a seguir costando!' ] },
+    { t:'Cómo superarla', ul:[
+     '<b>Busca contenido que te guste</b>, sobre cualquier tema, y sigue intentándolo. Piensa en el contenido que disfrutas en tu lengua materna y empieza a verlo en inglés.',
+     'Cada vez que encuentres un phrasal verb o una expresión nueva, simplemente <b>activa los subtítulos</b>, toma nota mental o intenta pensar en un verbo en inglés que signifique lo mismo, y sigue adelante.',
+     'Intenta mantener la <b>motivación alta</b>.',
+     '¡Mantén el optimismo centrándote en lo que <b>SÍ</b> puedes hacer! ¡Antes habrías soñado con poder hacer lo que ahora puedes hacer!' ] } ] },
+  l4:{ label:'Nivel 4', cefr:'Aproximadamente B2 bajo', place:'La ciudad',
+   focus:'Piensa en tu respuesta y en tus objetivos, y elige tu siguiente camino en consecuencia.',
+   tabs:[
+    { t:'Dónde estás', ul:[
+     'Entiendes a Evie hablando ‘a velocidad nativa’ en los episodios de su pódcast <b>sin ningún problema</b>.',
+     'Ves <b>contenido nativo</b>, y puede que tengas algunos creadores favoritos. Las series con trama (de ficción) todavía son un reto, pero podrías verlas si te concentras y usas subtítulos de vez en cuando.',
+     'Puedes hablar de <b>cualquier tema</b>, con algún error pequeño de vez en cuando. También puedes hablar de temas complejos que requieren sensibilidad, matices o estructuras gramaticales concretas, aunque tengas que pensar.',
+     'Podrías hacer amigos o trabajar en inglés, pero notarías una <b>diferencia</b> entre tu nivel de inglés y cómo te expresas en tu lengua materna. A veces te frustrará, y otras veces estarás contento con tu nivel.',
+     'A veces te encontrarás con temas de los que nunca has hablado y notarás que te falta vocabulario, pero sabrás arreglártelas.' ] },
+    { t:'Qué hacer', p:[ 'Lo que describimos aquí es un nivel funcional de inglés. Aquello que te cuesta o en lo que eres bueno será único para ti y para tu historia.' ],
+     ask:'En esta etapa suelo preguntar: <b>¿te sientes más seguro hablando de temas académicos, o de temas informales y charla del día a día?</b> Piensa en tu respuesta y en tus objetivos, y elige tu siguiente camino en consecuencia.',
+     groups:[ { h:'Para todos los caminos', ul:[
+      'Algo que sirve para todos los caminos es que deberías <b>leer, y leer MUCHÍSIMO</b>. Lee también en voz alta. Mejorará tu vocabulario y tu gramática, ¡así que es muy importante!',
+      '<b>Sigue hablando</b>, y habla mucho.' ] } ] } ] },
+  exam:{ label:'Hacer un examen o\nllegar al C1', place:'La universidad', hint:'Quizá estés pensando en presentarte a un examen B2 o C1',
+   focus:'Céntrate en corregir tu gramática.',
+   tabs:[
+    { t:'Para quién es', p:[ 'Aunque puedes mantener una conversación y desenvolverte en muchas situaciones, todavía puedes cometer muchos errores gramaticales. Eso te perjudicaría en un examen. Quizá estés pensando en presentarte a un examen B2 o C1.' ] },
+    { t:'Qué hacer', ul:[
+     '<b>Céntrate en corregir tu gramática.</b> Grábate, escucha cómo suenas y qué errores cometes, y luego haz ejercicios a propósito para corregirlos. Escribe frases, revísalas, etc.',
+     '<b>Lee literatura clásica</b>, aunque te parezca un poco aburrida, como <i>A Christmas Carol</i>. Cuando aparezca una palabra nueva, escríbela, úsala en 3 frases diferentes y compruébalas con IA.',
+     'Usa la Coffee Hour para sentarte de verdad a <b>construir respuestas</b> bien pensadas y organizadas. Practica diciéndolas como si estuvieras en un examen. <b>Memoriza los guiones</b> y repite el uso de frases para empezar (sentence openers). ¡Hay un PDF de sentence openers en el curso ‘Weekly Topics’!',
+     '<b>Sigue escuchando</b>, sin subtítulos. Busca series que te exijan y sigue trabajando.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'Mudarse a otro país /\ninglés informal', place:'El pueblo costero', hint:'Si la charla informal te cuesta más que el inglés académico',
+   focus:'Céntrate en poder hablar inglés con seguridad y de forma cercana.',
+   tabs:[
+    { t:'Para quién es', p:[
+     'Si la charla del día a día y las conversaciones informales te cuestan más que el inglés académico, estudia de esta manera. Céntrate en poder hablar inglés con seguridad y de forma cercana.',
+     'Echa un vistazo a los cursos de gramática, que tienen unidades sobre cómo ser educado, pero céntrate sobre todo en poder hablar con seguridad y de forma cercana. ¡La gente pasa por alto los errores gramaticales!',
+     'Céntrate en poder integrarte en la cultura y en ser una persona con la que a la gente le guste estar.' ] },
+    { t:'Qué hacer', ul:[
+     '<b>Aprende sobre la cultura.</b> Descubre qué está de moda e infórmate sobre ello.',
+     '<b>Mira comedia</b>: series de humor y monólogos.',
+     '<b>Aprende a ser educado y a ser insistente.</b> Piensa en tu tono, tus maneras y tu entonación. ¿Cómo interpretaría tu lenguaje corporal un hablante de inglés?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'Inglés de negocios', place:'El distrito financiero', hint:'Si necesitas el inglés sobre todo para conseguir trabajo',
+   focus:'Asegúrate de sentirte seguro al hablar y de poder expresarte.',
+   tabs:[
+    { t:'Para quién es', p:[
+     'Si necesitas el inglés sobre todo para conseguir trabajo, céntrate en aprender las palabras y expresiones clave de tu sector. La IA te puede ayudar con esto.',
+     'No te olvides de aprender también más inglés informal y charla del día a día – ¡es clave para crear relaciones con tus compañeros!',
+     'Lo principal es asegurarte de que te sientes seguro al hablar y de que puedes expresarte.' ] },
+    { t:'Qué hacer', ul:[
+     'Tanto el inglés de negocios como el informal son importantes. Tienes que caer bien, saber charlar, llevarte bien con la gente y ser cercano.',
+     'Aprende también a ser <b>claro</b> y a <b>argumentar</b>.',
+     '<b>Aprende un inglés sencillo y claro.</b> No caigas en la trampa de pensar que necesitas vocabulario complejo. El mejor inglés de negocios es sencillo y fácil de entender. Evita los vídeos que te enseñan inglés ‘C1’ – ¡no tiene valor en el trabajo!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', '¡sobre todo el tono y la entonación!'], ['Weekly topic', 'Responde a las preguntas centrándote sobre todo en usar frases cortas y en ser claro. ¡Grábate para comprobar cómo suenas!']] },
+  trop:{ label:'Nivel 5', cefr:'Aproximadamente C1 y más', place:'La isla tropical',
+   focus:'En esta etapa, de verdad deberías simplemente disfrutar de lo que puedes hacer.',
+   tabs:[
+    { t:'Dónde estás', ul:[
+     '<b>Casi nunca cometes errores</b> gramaticales, incluso cuando usas estructuras más complejas.',
+     'Puedes responder a <b>cualquier pregunta sobre cualquier tema</b>, y podrías escribir y publicar artículos de nivel académico en inglés.',
+     'Podrías estudiar cualquier carrera y rendir al mismo nivel que los demás.' ] },
+    { t:'Qué hacer', p:[
+     'En esta etapa, de verdad deberías simplemente <b>disfrutar de lo que puedes hacer</b>.',
+     'Sin embargo, si todavía quieres seguir avanzando y retarte, puede que aún tengas algunas <b>lagunas en tu inglés</b> en las que podrías trabajar, como por ejemplo:' ], ul:[
+     'Inglés histórico',
+     'El inglés que hablan los niños',
+     'El inglés que hablan personas con discapacidad o con dificultades del habla',
+     'El inglés de grupos menos representados en los medios habituales (acentos de clase trabajadora, acentos regionales, el lenguaje propio de distintos grupos étnicos)',
+     'Películas de antes del año 2000',
+     'Jerga (slang)' ] } ] } } };
+
+L10N.pt = { name:'Português', code:'pt-BR', dir:'ltr',
+ ui:{
+  sub:'roteiro de estudos', search:'Buscar ilhas…  ( / )', visited:'visitadas', seen:'visitada', wholeMap:'Mapa completo', guide:'Guia', back:'Voltar', trail:'Percurso:',
+  legend:'Legenda do mapa', islands:'ILHAS', routes:'ROTAS', mmcap:'clique para ver o mapa completo',
+  focus:'Foco', aim:'Objetivo', remember:'Lembre-se', skoolTab:'No Skool', skoolLead:'As partes mais úteis do Skool para esta parada:',
+  onward:'Próximas rotas', leading:'Rotas que chegam aqui', endPath:'Este é o fim deste caminho.', start:'É aqui que a jornada começa.', endMap:'Você chegou ao fim do roteiro. Aproveite a vista!',
+  kind:{ level:'Ilha', path:'Ilha de caminho', storm:'Ilhota rochosa em águas agitadas' },
+  bySea:'de barco, por águas agitadas', byPlane:'de avião', choose:'escolha seu caminho',
+  toastNew:'Nova ilha: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>Águas agitadas!</b> Aqui o progresso parece mais lento. Confie que está funcionando.', toastAll:'<b>Você visitou todas as ilhas!</b> Já viu o roteiro inteiro.',
+  introTitle:'Sua jornada no inglês', introSub:'Roteiro e plano de estudos do Evie’s English Club', introLine:'Clique em cada ilha para avançar pelos níveis.', begin:'Comece no Nível 1', seeMap:'Ver o mapa completo',
+  noResult:'Nenhuma ilha com esse nome…', cart2:'Roteiro de estudos', cart3:'do campo para a cidade',
+  keys:['ponte para a próxima etapa (as setas mostram o caminho)', 'atravessar as águas agitadas de barco', 'ponte de mão dupla', 'ir de avião'] },
+ edges:{ 'l1>l2':'Entender inglês\nsem legendas', 'l2>l3':'conteúdo para alunos\n95% compreensível', 'l3>plat':'o salto para o\nconteúdo nativo', 'plat>l4':'Tente manter a\nmotivação lá em cima', 'casual>trop':'Pegue um avião para\numa ilha tropical', 'biz>casual':'O inglês de negócios e o informal\nsão importantes' },
+ nodes:{
+  l1:{ label:'Nível 1', cefr:'Aproximadamente A2', place:'O campo',
+   focus:'Ouça MUITO material para alunos sem legendas.',
+   aim:'Entender inglês sem legendas, e ser entendido.',
+   tabs:[
+    { t:'Onde você está', ul:[
+     'Você provavelmente estudou inglês na escola, então sua maior habilidade é provavelmente a <b>leitura</b>, e você entende bastante da gramática inglesa.',
+     'Mas você tem <b>dificuldade para entender inglês sem legendas</b>, seja na sua língua materna ou em inglês. Até vídeos para alunos de inglês no YouTube ou no Bilibili (como os da Evie) podem ser um desafio, e se você tira as legendas, entende menos de 80% do que está assistindo.',
+     'Se você fala, consegue conversar sobre <b>temas simples usando frases simples</b>. Consegue se apresentar e dizer de onde é, e se sente mais seguro com verbos como ‘to go’, ‘to be’ e ‘to like’.',
+     'Seu cérebro muitas vezes está <b>traduzindo da sua língua materna</b> para o inglês quando você fala ou ouve. É por isso que você muitas vezes trava quando está falando com outra pessoa: não consegue entender o que ela diz e não consegue pensar nas palavras certas.' ] },
+    { t:'O que fazer', ul:[
+     '<b>Ouça MUITO</b> material para alunos <b>sem legendas</b>, mesmo que você só entenda 60% do que está ouvindo. Nesta etapa, nosso objetivo número um é desenvolver o lado do nosso cérebro que pensa em inglês e desligá-lo da nossa língua materna. Assistir a algo em inglês com legendas é um pouco como andar de bicicleta com rodinhas. Pode facilitar, mas no mundo real não existem legendas. Você precisa ganhar confiança sem elas! Isso é muito importante!',
+     '<b>Coloque um timer</b> de pelo menos 1 hora por dia, de preferência 2. Ouça <b>sem legendas</b>, porque estamos focando em desenvolver o lado do cérebro que pensa em inglês para ajudar você nas conversas.',
+     '<b>Procure vídeos feitos para alunos de inglês</b> (veja a lista de criadores). Vídeos de culinária, vlogs e vídeos de games serão os mais fáceis. Nesta etapa, evite podcasts ou vídeos em que uma pessoa só fala sem fazer nada visual, porque eles são mais difíceis.',
+     '<b>Pratique falar</b>, mas principalmente sozinho. Comece a ganhar confiança e fluência. Use os temas semanais toda semana e fale suas respostas em voz alta. Não analise demais seus erros nem se preocupe demais com a gramática – a gramática não é tão importante, e nosso objetivo é falar sem travar.' ],
+     tip:'<b>Teste-se:</b> uma boa forma de ver sua evolução é encontrar um podcast para alunos (eu tenho um), ouvir um episódio e ver quanto você entende. Anote a % que você entende sem legendas. Siga este plano de estudos e ouça o podcast de novo depois de 1 mês para ver se você entende mais.' } ],
+   skool:[['Listening practice course', 'principalmente os vlogs e vídeos do YouTube'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Nível 2', cefr:'Aproximadamente A2 alto, B1 baixo', place:'A vila',
+   focus:'Continue ouvindo, e ouvindo MUITO.',
+   aim:'Entender 95% do conteúdo para alunos e se sentir muito à vontade com ele.',
+   tabs:[
+    { t:'Onde você está', ul:[
+     'É muito parecido com o nível anterior, mas agora você está desenvolvendo mais <b>instinto para o inglês</b>.',
+     'Você entende os vídeos feitos para alunos <b>cerca de 80% sem legendas</b>, e está ficando mais seguro com podcasts para alunos de inglês. Você consegue entendê-los se prestar atenção.',
+     'Falar está ficando <b>mais fácil quando você está sozinho</b>, mas você ainda trava quando encontra alguém na vida real. Parece que o seu cérebro esquece tudo e você não consegue falar.',
+     'Conversar com as pessoas pode ser muito desmotivador nesta etapa.' ] },
+    { t:'O que fazer', p:[ 'Não entre em pânico, e saiba que você está com certeza no caminho certo e que está indo muito bem.' ], ul:[
+     '<b>Continue ouvindo, e ouvindo MUITO.</b> Use muitos podcasts enquanto faz outras coisas.',
+     '<b>Ainda não se preocupe demais com a gramática</b> nem em corrigir seus erros – só continue ouvindo, ouvindo, ouvindo.',
+     '<b>Continue falando sozinho</b> toda semana, usando as perguntas dos temas semanais.',
+     'Continue até entender <b>95% do conteúdo para alunos</b> e se sentir muito à vontade com ele.' ] } ],
+   skool:[['Listening practice course', 'principalmente os episódios do podcast'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Nível 3', cefr:'Aproximadamente B1 alto', place:'A cidade da feira',
+   focus:'Dê o salto do conteúdo para alunos para o conteúdo nativo mais fácil.',
+   aim:'Entender a Evie falando ‘em velocidade nativa’ nos episódios do podcast dela sem nenhum problema.',
+   tabs:[
+    { t:'Onde você está', ul:[
+     'Nesta etapa, <b>conteúdo para alunos não é problema</b> para você, mesmo sem legendas. Você entende o inglês quando ele é adaptado para alunos ou falado com clareza.',
+     'Você entende alguém falando com você e <b>consegue responder</b>. Você vai cometer muitos erros, e vai soar pior do que quando você fala sozinho, mas você consegue responder.',
+     'Você se sente seguro principalmente com <b>estruturas simples</b> e com o presente e o passado.',
+     'Quando prepara a resposta, você também consegue usar outros tempos verbais, como o condicional, mas isso exige concentração e preparação e não sai muito natural.' ] },
+    { t:'O que fazer', groups:[
+     { h:'Falar', ul:[
+      'Você precisa continuar ganhando confiança para falar, e começar a fazer isso de forma <b>mais intencional</b>.',
+      'Continue falando sozinho todos os dias sem gravar, mas também <b>comece a gravar sua fala</b>.',
+      'Pense em participar dos nossos <b>eventos de conversação</b>, mas você provavelmente vai precisar preparar suas respostas antes para se sentir seguro.' ] },
+     { h:'Ouvir', ul:[
+      'Ouvir ainda deve ser uma parte <b>ENORME</b> do seu tempo. Mas agora você deve dar o salto: deixar o conteúdo para alunos e ouvir <b>conteúdo nativo mais fácil</b>.',
+      'Reality shows, como os de namoro, vlogs de youtubers, rotinas de maquiagem e vídeos de games vão ser mais fáceis para você.',
+      'Se você fala uma língua que tem palavras em comum com o inglês (como uma língua românica), talvez também consiga entender documentários e conteúdo científico.',
+      'Vai parecer um desafio, mas tente ir além do conteúdo para alunos e partir para conteúdos mais complexos.' ] },
+     { h:'Ler', ul:[
+      'Nesta etapa, ler é <b>MUITO IMPORTANTE</b>, porque vai ajudar você a melhorar a gramática e ampliar o vocabulário.',
+      'Livros mais fáceis para alunos, como <i>The Curious Incident of the Dog in the Night-Time</i>, são os melhores para você.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'O platô\nintermediário', cefr:'Aproximadamente entre B1 e B2', place:'Águas agitadas',
+   focus:'Encontre conteúdo de que você goste, sobre qualquer assunto, e continue tentando.',
+   aim:'Mantenha o otimismo focando no que você CONSEGUE fazer!',
+   tabs:[
+    { t:'Por que parece difícil', ul:[
+     'Como você está passando do conteúdo para alunos para o conteúdo nativo, isso pode ser um <b>choque enorme</b>.',
+     'No começo do inglês, você avança mais rápido. Neste ponto, o progresso vai ser mais lento e vai parecer que nada está funcionando. <b>CONFIE que está.</b>',
+     'Uma das coisas mais difíceis para você vai ser que o conteúdo nativo usa muito mais <b>phrasal verbs e expressões</b> que você não conhece. Tudo bem, você vai se acostumar, mas esse vai ser o maior choque entre o conteúdo para alunos e o conteúdo nativo.',
+     '<b>O maior erro que as pessoas cometem é parar neste ponto.</b> Muita gente sente que já estuda há tanto tempo que não deveria mais ser difícil. Sinto muito, vai continuar sendo difícil!' ] },
+    { t:'Como atravessar', ul:[
+     '<b>Encontre conteúdo de que você goste</b>, sobre qualquer assunto, e continue tentando. Pense no conteúdo de que você gosta na sua língua materna e comece a assistir em inglês.',
+     'Cada vez que encontrar um phrasal verb ou uma expressão nova, é só <b>ativar as legendas</b>, fazer uma anotação mental ou tentar pensar num verbo em inglês que signifique a mesma coisa, e seguir em frente.',
+     'Tente manter a <b>motivação lá em cima</b>.',
+     'Mantenha o otimismo focando no que você <b>CONSEGUE</b> fazer! No passado, você teria sonhado em conseguir fazer o que consegue fazer hoje!' ] } ] },
+  l4:{ label:'Nível 4', cefr:'Aproximadamente B2 baixo', place:'A cidade grande',
+   focus:'Pense na sua resposta e nos seus objetivos, e escolha seu próximo caminho de acordo com eles.',
+   tabs:[
+    { t:'Onde você está', ul:[
+     'Você entende a Evie falando ‘em velocidade nativa’ nos episódios do podcast dela <b>sem nenhum problema</b>.',
+     'Você assiste a <b>conteúdo nativo</b> e talvez tenha alguns criadores favoritos. Séries com enredo (de ficção) ainda são um desafio, mas você conseguiria assistir se prestasse atenção e usasse legendas de vez em quando.',
+     'Você consegue falar sobre <b>qualquer assunto</b>, com erros pequenos de vez em quando. Também consegue falar sobre assuntos complexos que exigem sensibilidade, nuances ou estruturas gramaticais específicas, mas talvez precise pensar.',
+     'Você conseguiria fazer amigos ou trabalhar em inglês, mas sentiria uma <b>diferença</b> entre o seu nível de inglês e a forma como você se expressa na sua língua materna. Às vezes isso vai frustrar você, e outras vezes você vai ficar feliz com onde está.',
+     'Às vezes você vai encontrar assuntos sobre os quais nunca falou e vai sentir que falta vocabulário, mas você consegue se virar.' ] },
+    { t:'O que fazer', p:[ 'O que estamos descrevendo aqui é um nível funcional de inglês. Aquilo em que você tem dificuldade ou em que você é bom vai ser único para você e para a sua história.' ],
+     ask:'Costumo perguntar às pessoas nesta etapa: <b>você se sente mais seguro falando de assuntos acadêmicos, ou de assuntos informais e bate-papo?</b> Pense na sua resposta e nos seus objetivos, e escolha seu próximo caminho de acordo com eles.',
+     groups:[ { h:'Para todos os caminhos', ul:[
+      'Uma coisa que vale para todos os caminhos é que você deve <b>ler, e ler MUITO</b>. Leia em voz alta também. Isso vai melhorar seu vocabulário e sua gramática, então é muito importante!',
+      '<b>Continue falando</b>, e fale muito.' ] } ] } ] },
+  exam:{ label:'Fazer uma prova ou\nchegar ao C1', place:'A universidade', hint:'Talvez você esteja pensando em fazer uma prova B2 ou C1',
+   focus:'Foque em corrigir sua gramática.',
+   tabs:[
+    { t:'Para quem é', p:[ 'Mesmo conseguindo conversar e se virar em muitas situações, você ainda pode cometer muitos erros gramaticais. Isso atrapalharia você numa prova. Talvez você esteja pensando em fazer uma prova B2 ou C1.' ] },
+    { t:'O que fazer', ul:[
+     '<b>Foque em corrigir sua gramática.</b> Grave-se, veja como você soa e quais erros comete, e depois faça exercícios de propósito para corrigi-los. Escreva frases, revise, etc.',
+     '<b>Leia literatura mais antiga</b>, mesmo que pareça um pouco chata, como <i>A Christmas Carol</i>. Quando aparecer uma palavra nova, anote e use em 3 frases diferentes, depois confira com IA.',
+     'Use a Coffee Hour para sentar de verdade e <b>montar respostas</b> bem pensadas e organizadas. Pratique falando como se estivesse numa prova. <b>Memorize os roteiros</b> e repita o uso de frases de abertura (sentence openers). Tem um PDF de sentence openers no curso ‘Weekly Topics’!',
+     '<b>Continue ouvindo</b>, sem legendas. Encontre séries que desafiem você e continue se esforçando.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'Mudar de país /\ninglês informal', place:'A cidade litorânea', hint:'Se bater papo for mais difícil para você do que o inglês acadêmico',
+   focus:'Foque em conseguir falar inglês com confiança e de um jeito simpático.',
+   tabs:[
+    { t:'Para quem é', p:[
+     'Se bater papo e conversar informalmente for mais difícil para você do que o inglês acadêmico, estude desta forma. Foque em conseguir falar inglês com confiança e de um jeito simpático.',
+     'Dê uma olhada nos cursos de gramática, que têm unidades sobre como ser educado, mas foque principalmente em conseguir falar com confiança e de um jeito simpático. As pessoas relevam erros gramaticais!',
+     'Foque em conseguir se integrar à cultura e em ser uma pessoa com quem os outros gostam de estar.' ] },
+    { t:'O que fazer', ul:[
+     '<b>Aprenda sobre a cultura.</b> Descubra o que está em alta e se informe sobre isso.',
+     '<b>Assista a comédias</b> e stand-up.',
+     '<b>Aprenda a ser educado e a ser insistente.</b> Pense no seu tom, no seu jeito e na sua entonação. Como um falante de inglês interpretaria sua linguagem corporal?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'Inglês para negócios', place:'O distrito financeiro', hint:'Se você precisa do inglês principalmente para conseguir um emprego',
+   focus:'Garanta que você se sente seguro ao falar e que consegue se expressar.',
+   tabs:[
+    { t:'Para quem é', p:[
+     'Se você precisa do inglês principalmente para conseguir um emprego, foque em aprender as palavras e expressões-chave da sua área. A IA pode ajudar com isso.',
+     'Não se esqueça de aprender também mais inglês informal e bate-papo – é uma parte essencial para criar relações com os colegas!',
+     'O foco principal é garantir que você se sente seguro ao falar e que consegue se expressar.' ] },
+    { t:'O que fazer', ul:[
+     'O inglês para negócios e o inglês informal são importantes. Você precisa ser querido, saber bater papo, se dar bem com as pessoas e ser simpático.',
+     'Aprenda também a ser <b>claro</b> e a <b>argumentar</b>.',
+     '<b>Aprenda um inglês simples e claro.</b> Não caia na armadilha de achar que você precisa de vocabulário complexo. O melhor inglês para negócios é simples e fácil de entender. Evite vídeos que ensinam inglês ‘C1’ – isso não tem valor no trabalho!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'principalmente o tom e a entonação!'], ['Weekly topic', 'Responda às perguntas com foco especial em usar frases curtas e ser claro. Grave suas respostas para ver como você soa!']] },
+  trop:{ label:'Nível 5', cefr:'Aproximadamente C1 e além', place:'A ilha tropical',
+   focus:'Nesta etapa, você deveria mesmo só aproveitar o que consegue fazer.',
+   tabs:[
+    { t:'Onde você está', ul:[
+     'Você <b>raramente comete erros</b> gramaticais, mesmo usando estruturas mais complexas.',
+     'Você consegue responder <b>qualquer pergunta sobre qualquer assunto</b>, e poderia escrever e publicar artigos de nível acadêmico em inglês.',
+     'Você poderia fazer qualquer graduação e ter um bom desempenho.' ] },
+    { t:'O que fazer', p:[
+     'Nesta etapa, você deveria mesmo só <b>aproveitar o que consegue fazer</b>.',
+     'Mas, se ainda quiser se desenvolver e se desafiar, talvez você ainda tenha algumas <b>lacunas no seu inglês</b> que poderia trabalhar, como:' ], ul:[
+     'Inglês histórico',
+     'O inglês falado por crianças',
+     'O inglês falado por pessoas com deficiência ou dificuldades de fala',
+     'O inglês de grupos menos representados na mídia (sotaques da classe trabalhadora, sotaques regionais, a linguagem própria de diferentes grupos étnicos)',
+     'Filmes de antes dos anos 2000',
+     'Gírias (slang)' ] } ] } } };
+
+L10N.fr = { name:'Français', code:'fr', dir:'ltr',
+ ui:{
+  sub:'feuille de route', search:'Chercher une île…  ( / )', visited:'visitées', seen:'visitée', wholeMap:'Carte complète', guide:'Guide', back:'Retour', trail:'Parcours :',
+  legend:'Légende de la carte', islands:'ÎLES', routes:'ITINÉRAIRES', mmcap:'clique pour voir la carte complète',
+  focus:'Priorité', aim:'Objectif', remember:'N’oublie pas', skoolTab:'Sur le Skool', skoolLead:'Les parties du Skool les plus utiles à cette étape :',
+  onward:'Prochains itinéraires', leading:'Itinéraires qui mènent ici', endPath:'Ce chemin s’arrête ici.', start:'C’est ici que le voyage commence.', endMap:'Tu es arrivé au bout de la feuille de route. Profite de la vue !',
+  kind:{ level:'Île', path:'Île de parcours', storm:'Îlot rocheux en eaux agitées' },
+  bySea:'en bateau, à travers les eaux agitées', byPlane:'en avion', choose:'choisis ton parcours',
+  toastNew:'Nouvelle île : <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>Eaux agitées !</b> Ici, tes progrès semblent plus lents. Fais confiance au processus.', toastAll:'<b>Tu as visité toutes les îles !</b> Tu as vu toute la feuille de route.',
+  introTitle:'Ton voyage en anglais', introSub:'Feuille de route et plan d’étude d’Evie’s English Club', introLine:'Clique sur chaque île pour avancer d’un niveau à l’autre.', begin:'Commencer au niveau 1', seeMap:'Voir la carte complète',
+  noResult:'Aucune île ne porte ce nom…', cart2:'Feuille de route', cart3:'de la campagne à la ville',
+  keys:['pont vers l’étape suivante (les flèches montrent le sens)', 'traverser les eaux agitées en bateau', 'pont à double sens', 'voyager en avion'] },
+ edges:{ 'l1>l2':'Comprendre l’anglais\nsans sous-titres', 'l2>l3':'contenu pour apprenants\ncompris à 95 %', 'l3>plat':'le saut vers les\ncontenus natifs', 'plat>l4':'Essaie de garder\nta motivation au top', 'casual>trop':'Prends l’avion pour\nune île tropicale', 'biz>casual':'L’anglais professionnel et l’anglais courant\nsont tous les deux importants' },
+ nodes:{
+  l1:{ label:'Niveau 1', cefr:'Environ A2', place:'La campagne',
+   focus:'Écoute ÉNORMÉMENT de contenus pour apprenants, sans sous-titres.',
+   aim:'Comprendre l’anglais sans sous-titres, et te faire comprendre.',
+   tabs:[
+    { t:'Où tu en es', ul:[
+     'Tu as sûrement appris l’anglais à l’école, donc ton point fort est probablement la <b>lecture</b>, et tu comprends une bonne partie de la grammaire anglaise.',
+     'Par contre, tu as <b>du mal à comprendre l’anglais sans sous-titres</b>, qu’ils soient dans ta langue maternelle ou en anglais. Même les vidéos pour apprenants sur YouTube ou Bilibili (comme celles d’Evie) peuvent être difficiles, et si tu enlèves les sous-titres, tu comprends moins de 80 % de ce que tu regardes.',
+     'Si tu parles, tu peux aborder des <b>sujets simples avec des phrases simples</b>. Tu peux te présenter et dire d’où tu viens, et tu es le plus à l’aise avec des verbes comme ‘to go’, ‘to be’ et ‘to like’.',
+     'Ton cerveau est souvent en train de <b>traduire depuis ta langue maternelle</b> quand tu parles ou que tu écoutes. C’est pour ça que tu bloques souvent quand tu parles avec quelqu’un : tu ne comprends pas ce qu’on te dit, et tu ne trouves pas les bons mots.' ] },
+    { t:'Que faire', ul:[
+     '<b>Écoute ÉNORMÉMENT</b> de contenus pour apprenants <b>sans sous-titres</b>, même si tu ne comprends que 60 % de ce que tu entends. À cette étape, notre objectif numéro un est de développer la partie de notre cerveau qui pense en anglais, et de la détacher de notre langue maternelle. Regarder de l’anglais avec des sous-titres, c’est un peu comme faire du vélo avec des petites roues. Ça peut aider, mais dans la vraie vie, il n’y a pas de sous-titres. Tu dois prendre confiance sans eux ! C’est super important !',
+     '<b>Mets un minuteur</b> d’au moins 1 heure par jour, idéalement 2. Écoute <b>sans sous-titres</b>, parce que nous nous concentrons sur la partie du cerveau qui pense en anglais, pour t’aider dans les conversations.',
+     '<b>Trouve des vidéos faites pour les apprenants d’anglais</b> (voir la liste des créateurs). Les vidéos de cuisine, les vlogs et les vidéos de jeux seront les plus faciles. À cette étape, évite les podcasts ou les vidéos où une seule personne parle sans rien de visuel, car c’est plus difficile.',
+     '<b>Entraîne-toi à parler</b>, mais surtout tout seul. Commence à prendre confiance et à gagner en fluidité. Utilise les sujets de la semaine chaque semaine et dis tes réponses à voix haute. N’analyse pas trop tes erreurs et ne t’inquiète pas trop de la grammaire – la grammaire n’est pas si importante, et notre objectif est de parler sans bloquer.' ],
+     tip:'<b>Teste-toi :</b> une bonne façon de voir tes progrès est de trouver un podcast pour apprenants (j’en ai un), d’écouter un épisode et de voir combien tu comprends. Note le pourcentage que tu comprends sans sous-titres. Suis ce plan d’étude, puis réécoute le podcast au bout d’1 mois pour voir si tu comprends mieux.' } ],
+   skool:[['Listening practice course', 'surtout les vlogs et les vidéos YouTube'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Niveau 2', cefr:'Environ A2 avancé, B1 débutant', place:'Le village',
+   focus:'Continue d’écouter, et d’écouter ÉNORMÉMENT.',
+   aim:'Comprendre 95 % des contenus pour apprenants et être très à l’aise avec.',
+   tabs:[
+    { t:'Où tu en es', ul:[
+     'C’est très proche du niveau précédent, mais tu développes maintenant davantage <b>d’instinct pour l’anglais</b>.',
+     'Tu comprends les vidéos pour apprenants <b>à environ 80 % sans sous-titres</b>, et tu prends confiance avec les podcasts pour apprenants d’anglais. Tu peux les comprendre si tu te concentres dessus.',
+     'Parler devient <b>plus facile quand tu es seul</b>, mais tu bloques encore quand tu rencontres quelqu’un dans la vraie vie. On dirait que ton cerveau oublie tout et que tu ne peux plus parler.',
+     'Discuter avec les gens peut être très démotivant à cette étape.' ] },
+    { t:'Que faire', p:[ 'Pas de panique : sache que tu vas absolument dans la bonne direction et que tu te débrouilles très bien.' ], ul:[
+     '<b>Continue d’écouter, et d’écouter ÉNORMÉMENT.</b> Écoute plein de podcasts pendant que tu fais autre chose.',
+     '<b>Ne t’inquiète toujours pas trop de la grammaire</b> ni de corriger tes erreurs – écoute, écoute, écoute.',
+     '<b>Continue de parler tout seul</b> chaque semaine, avec les questions des sujets de la semaine.',
+     'Continue jusqu’à ce que tu comprennes <b>95 % des contenus pour apprenants</b> et que tu sois très à l’aise avec.' ] } ],
+   skool:[['Listening practice course', 'surtout les épisodes du podcast'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Niveau 3', cefr:'Environ B1 avancé', place:'Le bourg du marché',
+   focus:'Fais le saut des contenus pour apprenants vers des contenus natifs plus faciles.',
+   aim:'Comprendre Evie quand elle parle ‘à vitesse native’ dans son podcast, sans aucun problème.',
+   tabs:[
+    { t:'Où tu en es', ul:[
+     'À cette étape, <b>les contenus pour apprenants ne posent plus de problème</b>, même sans sous-titres. Tu comprends l’anglais quand il est simplifié pour les apprenants ou parlé clairement.',
+     'Tu comprends quelqu’un qui te parle et <b>tu peux répondre</b>. Tu feras beaucoup d’erreurs, et ce sera moins bien que quand tu parles tout seul, mais tu peux répondre.',
+     'Tu es surtout à l’aise avec les <b>structures simples</b>, le présent et le passé.',
+     'Quand tu prépares ta réponse, tu peux aussi utiliser d’autres temps, comme le conditionnel, mais ça demande de la concentration et de la préparation, et ce n’est pas très naturel.' ] },
+    { t:'Que faire', groups:[
+     { h:'Parler', ul:[
+      'Tu dois continuer à prendre confiance à l’oral, et commencer à le faire de façon <b>plus intentionnelle</b>.',
+      'Continue de parler tout seul chaque jour sans t’enregistrer, mais <b>commence aussi à t’enregistrer</b>.',
+      'Pense à rejoindre nos <b>événements de conversation</b>, mais tu auras probablement besoin de préparer tes réponses à l’avance pour te sentir en confiance.' ] },
+     { h:'Écouter', ul:[
+      'L’écoute doit rester une <b>ÉNORME</b> partie de ton temps. Mais maintenant, tu dois faire le saut : laisser les contenus pour apprenants et écouter des <b>contenus natifs plus faciles</b>.',
+      'La télé-réalité comme les émissions de rencontres, les vlogs de youtubeurs, les routines maquillage et les vidéos de jeux seront plus faciles pour toi.',
+      'Si tu parles une langue qui partage des mots avec l’anglais (comme une langue romane), tu pourras peut-être aussi comprendre des documentaires et des contenus scientifiques.',
+      'Ce sera un défi, mais essaie d’aller au-delà des contenus pour apprenants vers des contenus plus complexes.' ] },
+     { h:'Lire', ul:[
+      'À cette étape, la lecture est <b>TRÈS IMPORTANTE</b>, car elle t’aidera à améliorer ta grammaire et à enrichir ton vocabulaire.',
+      'Les livres plus faciles pour les apprenants, comme <i>The Curious Incident of the Dog in the Night-Time</i>, seront les meilleurs pour toi.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'Le plateau\nintermédiaire', cefr:'Environ entre B1 et B2', place:'Eaux agitées',
+   focus:'Trouve des contenus que tu aimes, sur n’importe quel sujet, et continue d’essayer.',
+   aim:'Reste optimiste en te concentrant sur ce que tu SAIS faire !',
+   tabs:[
+    { t:'Pourquoi c’est dur', ul:[
+     'Comme tu passes des contenus pour apprenants aux contenus natifs, ça peut être un <b>gros choc</b>.',
+     'Au début de l’apprentissage de l’anglais, on progresse plus vite. À ce stade, les progrès seront plus lents et tu auras l’impression que rien ne marche. <b>FAIS CONFIANCE : ça marche.</b>',
+     'L’une des choses les plus difficiles, c’est que les contenus natifs utilisent beaucoup plus de <b>phrasal verbs et d’expressions</b> que tu ne connais pas. Ce n’est pas grave, tu vas t’y habituer, mais ce sera le plus gros choc entre les contenus pour apprenants et les contenus natifs.',
+     '<b>La plus grosse erreur, c’est d’abandonner à ce moment-là.</b> Beaucoup de gens ont l’impression d’étudier depuis si longtemps que ça ne devrait plus être difficile. Désolée, ça va continuer à être difficile !' ] },
+    { t:'Comment s’en sortir', ul:[
+     '<b>Trouve des contenus que tu aimes</b>, sur n’importe quel sujet, et continue d’essayer. Pense à ce que tu aimes regarder dans ta langue maternelle et commence à le regarder en anglais.',
+     'Chaque fois que tu rencontres un nouveau phrasal verb ou une nouvelle expression, <b>active les sous-titres</b>, note-le dans ta tête ou essaie de penser à un verbe anglais qui veut dire la même chose, et continue.',
+     'Essaie de garder <b>ta motivation au top</b>.',
+     'Reste optimiste en te concentrant sur ce que tu <b>SAIS</b> faire ! Avant, tu aurais rêvé de pouvoir faire ce que tu fais aujourd’hui !' ] } ] },
+  l4:{ label:'Niveau 4', cefr:'Environ B2 débutant', place:'La ville',
+   focus:'Réfléchis à ta réponse et à tes objectifs, et choisis ton prochain parcours en fonction.',
+   tabs:[
+    { t:'Où tu en es', ul:[
+     'Tu comprends Evie quand elle parle ‘à vitesse native’ dans son podcast, <b>sans aucun problème</b>.',
+     'Tu regardes des <b>contenus natifs</b>, et tu as peut-être quelques créateurs préférés. Les séries avec une intrigue (de fiction) restent un défi, mais tu pourrais les regarder en te concentrant et en mettant les sous-titres de temps en temps.',
+     'Tu peux parler de <b>n’importe quel sujet</b>, avec de petites erreurs de temps en temps. Tu peux aussi parler de sujets complexes qui demandent de la sensibilité, des nuances ou des structures grammaticales précises, mais ça peut te demander de réfléchir.',
+     'Tu pourrais te faire des amis ou travailler en anglais, mais tu sentirais un <b>écart</b> entre ton niveau d’anglais et ta façon de t’exprimer dans ta langue maternelle. Parfois ça te frustrera, et d’autres fois tu seras content de là où tu en es.',
+     'Parfois, tu tomberas sur des sujets dont tu n’as jamais parlé et tu sentiras un vrai manque de vocabulaire, mais tu arriveras à te débrouiller.' ] },
+    { t:'Que faire', p:[ 'Ce qu’on décrit ici, c’est un niveau d’anglais fonctionnel. Ce qui est difficile pour toi ou ce que tu fais bien dépend de toi et de ton parcours.' ],
+     ask:'Je demande souvent aux apprenants à cette étape : <b>es-tu plus à l’aise pour parler de sujets académiques, ou de sujets du quotidien et de small talk ?</b> Réfléchis à ta réponse et à tes objectifs, et choisis ton prochain parcours en fonction.',
+     groups:[ { h:'Pour tous les parcours', ul:[
+      'Une chose vaut pour tous les parcours : tu dois <b>lire, et lire ÉNORMÉMENT</b>. Lis aussi à voix haute. Ça améliorera ton vocabulaire et ta grammaire, donc c’est super important !',
+      '<b>Continue de parler</b>, et parle beaucoup.' ] } ] } ] },
+  exam:{ label:'Passer un examen ou\nviser le C1', place:'L’université', hint:'Tu prévois peut-être de passer un examen B2 ou C1',
+   focus:'Concentre-toi sur la correction de ta grammaire.',
+   tabs:[
+    { t:'Pour qui', p:[ 'Même si tu peux tenir une conversation et te débrouiller dans beaucoup de situations, tu fais peut-être encore beaucoup d’erreurs de grammaire. Ça te pénaliserait à un examen. Tu prévois peut-être de passer un examen B2 ou C1.' ] },
+    { t:'Que faire', ul:[
+     '<b>Concentre-toi sur la correction de ta grammaire.</b> Enregistre-toi, écoute comment tu parles et quelles erreurs tu fais, puis fais exprès des exercices pour les corriger. Écris des phrases, vérifie-les, etc.',
+     '<b>Lis de la littérature plus ancienne</b>, même si elle peut sembler un peu ennuyeuse, comme <i>A Christmas Carol</i>. Quand un nouveau mot apparaît, écris-le, utilise-le dans 3 phrases différentes, puis vérifie avec l’IA.',
+     'Utilise la Coffee Hour pour vraiment t’asseoir et <b>construire des réponses</b> bien pensées et organisées. Entraîne-toi à les dire comme si tu les présentais à un examen. <b>Apprends tes textes par cœur</b> et réutilise les sentence openers (débuts de phrases). Il y a un PDF de sentence openers dans le cours ‘Weekly Topics’ !',
+     '<b>Continue d’écouter</b>, sans sous-titres. Trouve des séries qui te poussent et continue de travailler.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'S’installer à l’étranger /\nanglais courant', place:'La ville balnéaire', hint:'Si le small talk et les conversations décontractées sont plus difficiles pour toi que l’anglais académique',
+   focus:'Concentre-toi sur le fait de parler anglais avec assurance et de façon sympathique.',
+   tabs:[
+    { t:'Pour qui', p:[
+     'Si le small talk et les conversations décontractées sont plus difficiles pour toi que l’anglais académique, étudie de cette façon. Concentre-toi sur le fait de parler anglais avec assurance et de façon sympathique.',
+     'Jette un œil aux cours de grammaire, qui ont des unités sur la politesse, mais concentre-toi surtout sur le fait de parler avec assurance et de façon sympathique. Les gens pardonnent facilement les erreurs de grammaire !',
+     'Concentre-toi sur le fait de t’intégrer dans la culture, et d’être quelqu’un avec qui les gens aiment passer du temps.' ] },
+    { t:'Que faire', ul:[
+     '<b>Découvre la culture.</b> Renseigne-toi sur ce qui est tendance.',
+     '<b>Regarde des comédies</b> : séries comiques et stand-up.',
+     '<b>Apprends à être poli et à insister.</b> Pense à ton ton, à ta manière d’être et à ton intonation. Comment un anglophone interpréterait-il ton langage corporel ?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'Anglais professionnel', place:'Le quartier des affaires', hint:'Si tu as surtout besoin de l’anglais pour trouver un emploi',
+   focus:'Assure-toi de te sentir en confiance quand tu parles et de pouvoir t’exprimer.',
+   tabs:[
+    { t:'Pour qui', p:[
+     'Si tu as surtout besoin de l’anglais pour trouver un emploi, concentre-toi sur les mots et expressions clés de ton secteur. L’IA peut t’aider pour ça.',
+     'N’oublie pas d’apprendre aussi plus d’anglais courant et de small talk – c’est essentiel pour créer des liens avec tes collègues !',
+     'L’essentiel, c’est de te sentir en confiance quand tu parles et de pouvoir t’exprimer.' ] },
+    { t:'Que faire', ul:[
+     'L’anglais professionnel et l’anglais courant sont tous les deux importants. Tu dois être apprécié, savoir faire du small talk, bien t’entendre avec les gens et être agréable.',
+     'Apprends aussi à être <b>clair</b> et à <b>défendre tes idées</b>.',
+     '<b>Apprends un anglais simple et clair.</b> Ne tombe pas dans le piège de croire que tu as besoin d’un vocabulaire compliqué. Le meilleur anglais professionnel est simple et facile à comprendre. Évite les vidéos qui t’apprennent l’anglais ‘C1’ – ça n’a pas de valeur au travail !' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'surtout le ton et la hauteur de la voix !'], ['Weekly topic', 'Réponds aux questions en te concentrant surtout sur des phrases courtes et sur la clarté. Enregistre tes réponses pour entendre comment tu parles !']] },
+  trop:{ label:'Niveau 5', cefr:'Environ C1 et au-delà', place:'L’île tropicale',
+   focus:'À cette étape, tu devrais vraiment juste profiter de ce que tu sais faire.',
+   tabs:[
+    { t:'Où tu en es', ul:[
+     'Tu fais <b>rarement des erreurs</b> de grammaire, même avec des structures plus complexes.',
+     'Tu peux répondre à <b>n’importe quelle question sur n’importe quel sujet</b>, et tu pourrais écrire et publier des articles de niveau universitaire en anglais.',
+     'Tu pourrais suivre n’importe quelle formation universitaire et être aussi performant que les autres.' ] },
+    { t:'Que faire', p:[
+     'À cette étape, tu devrais vraiment juste <b>profiter de ce que tu sais faire</b>.',
+     'Mais si tu veux encore progresser et te lancer des défis, il te reste peut-être quelques <b>lacunes en anglais</b> sur lesquelles travailler, par exemple :' ], ul:[
+     'L’anglais historique',
+     'L’anglais parlé par les enfants',
+     'L’anglais parlé par des personnes en situation de handicap ou ayant des troubles de la parole',
+     'L’anglais de groupes peu représentés dans les médias habituels (accents de la classe ouvrière, accents régionaux, langage propre à différents groupes ethniques)',
+     'Les films d’avant 2000',
+     'L’argot (slang)' ] } ] } } };
+
+L10N.ja = { name:'日本語', code:'ja', dir:'ltr',
+ ui:{
+  sub:'学習ロードマップ', search:'島を検索…  ( / )', visited:'訪問済み', seen:'訪問済み', wholeMap:'全体マップ', guide:'ガイド', back:'戻る', trail:'足あと：',
+  legend:'地図の凡例', islands:'島', routes:'ルート', mmcap:'クリックで全体マップへ',
+  focus:'重点', aim:'目標', remember:'忘れないで', skoolTab:'Skoolで', skoolLead:'このステージで特に役立つSkoolのコンテンツ：',
+  onward:'次へのルート', leading:'ここへ来るルート', endPath:'この道はここで終わりです。', start:'旅はここから始まります。', endMap:'ロードマップのゴールに到着しました。景色を楽しんでください！',
+  kind:{ level:'島', path:'進路の島', storm:'荒波の中の岩の小島' },
+  bySea:'ボートで荒波を越えて', byPlane:'飛行機で', choose:'進路を選ぼう',
+  toastNew:'新しい島に到着：<b>{name}</b>（{n}/{t}）', toastStorm:'⚠ <b>荒波！</b> ここでは上達がゆっくりに感じます。ちゃんと前に進んでいると信じて。', toastAll:'<b>すべての島を訪れました！</b> ロードマップ全体を見終わりました。',
+  introTitle:'あなたの英語の旅', introSub:'Evie’s English Club 学習ロードマップ＆学習プラン', introLine:'島をクリックして、レベルを進んでいきましょう。', begin:'レベル1から始める', seeMap:'全体マップを見る',
+  noResult:'その名前の島はありません…', cart2:'学習ロードマップ', cart3:'田舎から都会へ',
+  keys:['次のステージへの橋（矢印が進む方向）', 'ボートで荒波を渡る', '双方向の橋', '飛行機で移動'] },
+ edges:{ 'l1>l2':'字幕なしで\n英語がわかる', 'l2>l3':'学習者向けコンテンツが\n95%わかる', 'l3>plat':'ネイティブ向け\nコンテンツへの飛躍', 'plat>l4':'モチベーションを\n高く保とう', 'casual>trop':'飛行機で\n南の島へ', 'biz>casual':'ビジネス英語も日常英語も\nどちらも大切' },
+ nodes:{
+  l1:{ label:'レベル1', cefr:'おおよそA2', place:'田舎',
+   focus:'学習者向けの素材を、字幕なしでたくさん聞きましょう。',
+   aim:'字幕なしで英語がわかり、相手にも伝わること。',
+   tabs:[
+    { t:'今のあなた', ul:[
+     'おそらく学校で英語を勉強したので、一番得意なのは<b>リーディング</b>で、英語の文法もかなり理解しています。',
+     'でも、<b>字幕なしで英語を理解するのは難しい</b>と感じています（母語の字幕でも英語の字幕でも）。英語学習者向けのYouTubeやBilibiliの動画（Evieの動画など）でも難しいことがあり、字幕を消すと、見ている内容の80%もわかりません。',
+     '話す場合は、<b>簡単なフレーズで簡単な話題</b>について話せます。自己紹介や出身地を言うことができ、‘to go’、‘to be’、‘to like’のような動詞が一番自信があります。',
+     '話したり聞いたりするとき、頭の中でよく<b>母語から英語に翻訳</b>しています。だから人と話すとき、よく固まってしまいます。相手の言っていることがわからず、適切な言葉が思い浮かばないからです。' ] },
+    { t:'やること', ul:[
+     '学習者向けの素材を<b>字幕なしで</b>、<b>たくさん聞きましょう</b>。聞いている内容の60%しかわからなくても大丈夫です。この段階での一番の目標は、脳の「英語で考える部分」を育てて、母語から切り離すことです。字幕付きで英語を見るのは、補助輪付きの自転車に乗るようなもの。楽にはなりますが、現実の世界に字幕はありません。字幕なしで自信をつける必要があります！これはとても大切です！',
+     '<b>タイマーをセット</b>して、1日最低1時間、できれば2時間聞きましょう。<b>字幕なしで</b>聞くこと。会話で役立つように、脳の「英語で考える部分」を育てることに集中しているからです。',
+     '<b>英語学習者向けに作られた動画を探しましょう</b>（クリエイターのリストを参照）。料理動画、Vlog、ゲーム動画などが一番わかりやすいです。この段階では、ポッドキャストや、一人が話しているだけで視覚的な動きがない動画は難しいので避けましょう。',
+     '<b>話す練習をしましょう</b>。ただし、主に一人で。自信と流暢さを少しずつ身につけていきます。毎週のトピックを使って、答えを声に出して言いましょう。間違いを分析しすぎたり、文法を気にしすぎたりしないでください – 文法はそれほど重要ではなく、目標は固まらずに話せるようになることです。' ],
+     tip:'<b>自分を試してみよう：</b>上達を確かめるには、学習者向けのポッドキャスト（私もやっています）を見つけて1エピソード聞き、どれくらいわかるか確かめるのがおすすめです。字幕なしでわかった割合（%）を書き留めましょう。この学習プランを続けて、1か月後にもう一度同じポッドキャストを聞き、前よりわかるようになったか確かめてみましょう。' } ],
+   skool:[['Listening practice course', '特にVlogとYouTube動画'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'レベル2', cefr:'おおよそA2上位〜B1下位', place:'村',
+   focus:'聞き続けましょう。とにかくたくさん聞きましょう。',
+   aim:'学習者向けコンテンツが95%わかり、とても楽に感じられること。',
+   tabs:[
+    { t:'今のあなた', ul:[
+     '前のレベルとよく似ていますが、<b>英語の感覚</b>が少しずつ身についてきています。',
+     '学習者向けの動画が<b>字幕なしで80%くらい</b>わかり、英語学習者向けのポッドキャストにも自信がついてきています。集中して聞けば理解できます。',
+     '<b>一人のときは話すのが楽に</b>なってきましたが、実際に人と会うとまだ固まってしまいます。頭が真っ白になって、話せなくなる感じです。',
+     'この段階では、人と話すとやる気をなくしてしまうことがあります。' ] },
+    { t:'やること', p:[ '焦らないでください。あなたは確実に正しい方向に進んでいて、とてもよく頑張っています。' ], ul:[
+     '<b>聞き続けましょう。とにかくたくさん聞きましょう。</b>何か他のことをしながら、ポッドキャストをたくさん聞きましょう。',
+     '<b>まだ文法</b>や間違いの修正は気にしすぎないでください – ひたすら聞いて、聞いて、聞きましょう。',
+     '毎週のトピックの質問を使って、<b>毎週一人で話す練習</b>を続けましょう。',
+     '学習者向けコンテンツが<b>95%わかり</b>、とても楽に感じられるようになるまで続けましょう。' ] } ],
+   skool:[['Listening practice course', '特にポッドキャストのエピソード'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'レベル3', cefr:'おおよそB1上位', place:'市場のある町',
+   focus:'学習者向けコンテンツから、やさしめのネイティブ向けコンテンツへ飛躍しましょう。',
+   aim:'Evieがポッドキャストで‘ネイティブスピード’で話すのを、問題なく理解できること。',
+   tabs:[
+    { t:'今のあなた', ul:[
+     'この段階では、<b>学習者向けコンテンツは問題なく</b>、字幕なしでも理解できます。学習者向けにやさしくしてある英語や、はっきり話される英語なら理解できます。',
+     '話しかけられれば理解でき、<b>答えることができます</b>。間違いはたくさんありますし、一人で話すときより下手に聞こえますが、答えることはできます。',
+     '主に<b>シンプルな構文</b>と、現在形・過去形には自信があります。',
+     '答えを準備すれば、仮定法など他の時制も使えますが、集中と準備が必要で、あまり自然ではありません。' ] },
+    { t:'やること', groups:[
+     { h:'スピーキング', ul:[
+      '話す自信をつけ続けることが必要です。そして、それを<b>もっと意識的に</b>やり始めましょう。',
+      '録音せずに毎日一人で話す練習を続けつつ、<b>自分の話す声の録音</b>も始めましょう。',
+      '<b>会話イベント</b>への参加も考えてみましょう。ただ、自信を持つために、答えを前もって準備しておく必要があるでしょう。' ] },
+     { h:'リスニング', ul:[
+      'リスニングは引き続き、時間の<b>大部分</b>を占めるべきです。ただし今は、学習者向けコンテンツから離れて、<b>やさしめのネイティブ向けコンテンツ</b>を聞く段階です。',
+      '恋愛リアリティ番組、YouTuberのVlog、メイク動画、ゲーム動画などは、比較的わかりやすいはずです。',
+      '英語と共通の単語が多い言語（ロマンス諸語など）を話す人なら、ドキュメンタリーや科学系のメディアも理解できるかもしれません。',
+      '難しく感じるはずですが、学習者向けコンテンツを越えて、もっと複雑なメディアに挑戦しましょう。' ] },
+     { h:'リーディング', ul:[
+      'この段階では、読むことが<b>とても大切</b>です。文法が上達し、語彙が広がります。',
+      '<i>The Curious Incident of the Dog in the Night-Time</i>のような、学習者にも読みやすい本が一番おすすめです。' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'中級の\n停滞期', cefr:'おおよそB1とB2の間', place:'荒波',
+   focus:'どんなテーマでもいいので、好きなコンテンツを見つけて挑戦し続けましょう。',
+   aim:'「できること」に目を向けて、前向きでいましょう！',
+   tabs:[
+    { t:'なぜ難しく感じるのか', ul:[
+     '学習者向けコンテンツからネイティブ向けコンテンツへ移る時期なので、<b>大きなショック</b>を感じることがあります。',
+     '英語学習の初期は、上達が速く感じられます。この段階では上達がゆっくりになり、何も効果がないように感じるでしょう。<b>ちゃんと効果があると信じてください。</b>',
+     '特に難しいのは、ネイティブ向けコンテンツには知らない<b>句動詞（phrasal verbs）や表現</b>がずっと多く出てくることです。大丈夫、いずれ慣れますが、これが学習者向けとネイティブ向けの一番大きなギャップです。',
+     '<b>一番多い失敗は、ここでやめてしまうことです。</b>長い間勉強してきたのだから、もう難しくないはずだと感じる人が多いのです。ごめんなさい、これからも難しく感じます！' ] },
+    { t:'乗り越え方', ul:[
+     'どんなテーマでもいいので、<b>好きなコンテンツを見つけて</b>挑戦し続けましょう。母語で楽しんでいるコンテンツを思い浮かべて、それを英語で見始めましょう。',
+     '新しい句動詞や表現に出会ったら、<b>字幕をつけて</b>頭の中にメモするか、同じ意味の英語の動詞を考えてみて、そのまま先に進みましょう。',
+     '<b>モチベーションを高く</b>保ちましょう。',
+     '「<b>できること</b>」に目を向けて、前向きでいましょう！昔のあなたなら、今できることができるようになるのを夢見ていたはずです！' ] } ] },
+  l4:{ label:'レベル4', cefr:'おおよそB2下位', place:'都会',
+   focus:'自分の答えと目標をよく考えて、それに合った次の進路を選びましょう。',
+   tabs:[
+    { t:'今のあなた', ul:[
+     'Evieがポッドキャストで‘ネイティブスピード’で話すのを、<b>問題なく</b>理解できます。',
+     '<b>ネイティブ向けコンテンツ</b>を見ていて、好きなクリエイターもいるかもしれません。ストーリーのあるドラマ（フィクション）はまだ難しいですが、集中して、ときどき字幕を使えば見られます。',
+     '<b>どんな話題でも</b>話せて、ミスはたまに小さなものがある程度です。繊細さやニュアンス、特定の文法構造が必要な複雑な話題でも話せますが、考える時間が必要なこともあります。',
+     '英語で友達を作ったり、仕事をしたりできますが、自分の英語力と母語での表現力の間に<b>ギャップ</b>を感じるでしょう。それにもどかしさを感じることもあれば、今のレベルに満足することもあります。',
+     '今まで話したことのない話題に出会うと、語彙が足りないと強く感じることがありますが、なんとか切り抜けることができます。' ] },
+    { t:'やること', p:[ 'ここで説明しているのは、実用レベルの英語です。何が苦手で何が得意かは、あなた自身とこれまでの経験によって人それぞれです。' ],
+     ask:'この段階の学習者によくこう聞きます：<b>学術的な話題と、日常的な話題や雑談、どちらのほうが自信を持って話せますか？</b>自分の答えと目標をよく考えて、それに合った次の進路を選びましょう。',
+     groups:[ { h:'どの進路でも共通', ul:[
+      'どの進路にも共通して言えるのは、<b>読むこと、それもたくさん読むこと</b>です。声に出して読むのもおすすめです。語彙も文法も上達するので、本当に大切です！',
+      '<b>話し続けましょう</b>。たくさん話しましょう。' ] } ] } ] },
+  exam:{ label:'試験を受ける／\nC1を目指す', place:'大学', hint:'B2やC1の試験を受ける予定かもしれません',
+   focus:'文法のミスを直すことに集中しましょう。',
+   tabs:[
+    { t:'こんな人向け', p:[ '会話はできて、多くの場面で困らないとしても、まだ文法のミスが多いかもしれません。試験ではそれが足を引っ張ります。B2やC1の試験を受ける予定かもしれません。' ] },
+    { t:'やること', ul:[
+     '<b>文法のミスを直すことに集中しましょう。</b>自分の声を録音して、どう聞こえるか、どんなミスをしているかを確かめ、それを直すための練習を意識的にしましょう。文を書いて、チェックして、などなど。',
+     '<i>A Christmas Carol</i>のような、少し退屈かもしれない<b>古い文学作品を読みましょう</b>。新しい単語が出てきたら書き留めて、3つの違う文で使い、AIでチェックしましょう。',
+     'Coffee Hourを使って、じっくり座って、よく練られた構成の<b>答えを組み立てましょう</b>。試験で発表するつもりで、声に出して練習しましょう。<b>台本を覚えて</b>、文の書き出し表現（sentence openers）を繰り返し使いましょう。‘Weekly Topics’コースに、文の書き出し表現のPDFがあります！',
+     '<b>字幕なしで聞き続けましょう</b>。自分にとって挑戦になるドラマを見つけて、取り組み続けましょう。' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'海外移住／\n日常英語', place:'海辺の町', hint:'学術的な英語より、雑談やカジュアルな会話のほうが難しいなら',
+   focus:'自信を持って、フレンドリーに英語を話せるようになることに集中しましょう。',
+   tabs:[
+    { t:'こんな人向け', p:[
+     '学術的な英語より、雑談やカジュアルな会話のほうが難しいと感じるなら、この方法で学びましょう。自信を持って、フレンドリーに英語を話せるようになることに集中しましょう。',
+     '文法コースには丁寧な言い方のユニットもあるので見てみてください。でも、主に自信を持ってフレンドリーに話せるようになることに集中しましょう。文法のミスは大目に見てもらえます！',
+     'その文化に溶け込めるようになること、そして一緒にいて楽しいと思われる人になることに集中しましょう。' ] },
+    { t:'やること', ul:[
+     '<b>文化について学びましょう。</b>今何が流行っているかを調べて、それについて知りましょう。',
+     '<b>コメディを見ましょう</b>。コメディ番組やスタンダップコメディなど。',
+     '<b>丁寧な言い方と、押しの強い言い方を学びましょう。</b>声のトーン、態度、イントネーションを意識しましょう。英語話者はあなたのボディランゲージをどう受け取るでしょうか？' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'ビジネス英語', place:'ビジネス街', hint:'主に仕事を得るために英語が必要なら',
+   focus:'自信を持って話せて、自分の考えを表現できるようにしましょう。',
+   tabs:[
+    { t:'こんな人向け', p:[
+     '主に仕事を得るために英語が必要なら、自分の業界の重要な単語や表現を学ぶことに集中しましょう。AIが役に立ちます。',
+     '日常英語や雑談ももっと学ぶことを忘れずに – 同僚との関係づくりにとても大切です！',
+     '一番大事なのは、自信を持って話せて、自分の考えを表現できるようになることです。' ] },
+    { t:'やること', ul:[
+     'ビジネス英語も日常英語もどちらも大切です。好かれること、雑談すること、人とうまくやっていくこと、親しみやすくあることが必要です。',
+     '<b>わかりやすく</b>伝える方法と、<b>議論する</b>方法も学びましょう。',
+     '<b>シンプルでわかりやすい英語を身につけましょう。</b>難しい語彙が必要だという思い込みにはまらないでください。最高のビジネス英語は、シンプルでわかりやすい英語です。「C1」英語を教える動画は避けましょう – 職場ではあまり価値がありません！' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', '特に声のトーンと音の高さに注目！'], ['Weekly topic', '短い文を使い、わかりやすく伝えることを特に意識して質問に答えましょう。答えを録音して、自分がどう聞こえるか確かめましょう！']] },
+  trop:{ label:'レベル5', cefr:'おおよそC1以上', place:'南の島',
+   focus:'この段階では、今できることをただ楽しんでください。',
+   tabs:[
+    { t:'今のあなた', ul:[
+     '複雑な構文を使っても、文法のミスは<b>めったにありません</b>。',
+     '<b>どんな話題のどんな質問</b>にも答えられ、学術レベルの論文を英語で書いて発表することもできます。',
+     'どんな学位課程でも学ぶことができ、他の学生と対等に渡り合えます。' ] },
+    { t:'やること', p:[
+     'この段階では、<b>今できることをただ楽しんでください</b>。',
+     'それでもさらに伸ばしたい、挑戦したいという人は、まだ<b>英語の穴</b>が残っているかもしれません。例えば：' ], ul:[
+     '歴史的な英語',
+     '子どもが話す英語',
+     '障害や言語障害のある人が話す英語',
+     '一般的なメディアであまり取り上げられないグループの英語（労働者階級のアクセント、地方のアクセント、さまざまな民族グループ特有の言葉）',
+     '2000年以前の映画',
+     'スラング' ] } ] } } };
+
+L10N.ko = { name:'한국어', code:'ko', dir:'ltr',
+ ui:{
+  sub:'학습 로드맵', search:'섬 검색…  ( / )', visited:'방문', seen:'방문함', wholeMap:'전체 지도', guide:'가이드', back:'뒤로', trail:'지나온 길:',
+  legend:'지도 범례', islands:'섬', routes:'경로', mmcap:'클릭하면 전체 지도로',
+  focus:'집중할 것', aim:'목표', remember:'기억하세요', skoolTab:'Skool에서', skoolLead:'이 단계에서 가장 유용한 Skool 콘텐츠:',
+  onward:'다음 경로', leading:'이곳으로 오는 경로', endPath:'이 길은 여기서 끝납니다.', start:'여정은 여기서 시작됩니다.', endMap:'로드맵의 끝에 도착했어요. 풍경을 즐기세요!',
+  kind:{ level:'섬', path:'진로의 섬', storm:'거친 바다 속 바위섬' },
+  bySea:'배를 타고 거친 바다를 건너', byPlane:'비행기로', choose:'진로를 선택하세요',
+  toastNew:'새로운 섬 도착: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>거친 바다!</b> 여기서는 실력이 느리게 느는 것처럼 느껴져요. 분명히 효과가 있다고 믿으세요.', toastAll:'<b>모든 섬을 방문했어요!</b> 로드맵 전체를 둘러봤습니다.',
+  introTitle:'나의 영어 여정', introSub:'Evie’s English Club 학습 로드맵과 학습 계획', introLine:'섬을 클릭해서 레벨을 하나씩 넘어가 보세요.', begin:'레벨 1부터 시작하기', seeMap:'전체 지도 보기',
+  noResult:'그런 이름의 섬은 없어요…', cart2:'학습 로드맵', cart3:'시골에서 도시까지',
+  keys:['다음 단계로 가는 다리 (화살표가 방향을 알려줘요)', '배를 타고 거친 바다 건너기', '양방향 다리', '비행기로 이동'] },
+ edges:{ 'l1>l2':'자막 없이\n영어 이해하기', 'l2>l3':'학습자용 콘텐츠\n95% 이해', 'l3>plat':'원어민 콘텐츠로\n도약하기', 'plat>l4':'동기부여를\n높게 유지하세요', 'casual>trop':'비행기를 타고\n열대 섬으로', 'biz>casual':'비즈니스 영어와 일상 영어\n둘 다 중요해요' },
+ nodes:{
+  l1:{ label:'레벨 1', cefr:'대략 A2', place:'시골',
+   focus:'학습자용 자료를 자막 없이 아주 많이 들으세요.',
+   aim:'자막 없이 영어를 이해하고, 내 말도 상대에게 전달되는 것.',
+   tabs:[
+    { t:'지금 나의 상태', ul:[
+     '아마 학교에서 영어를 배웠을 거예요. 그래서 가장 자신 있는 건 <b>읽기</b>이고, 영어 문법도 꽤 많이 이해하고 있어요.',
+     '하지만 <b>자막 없이 영어를 이해하는 건 어렵게</b> 느껴져요. 모국어 자막이든 영어 자막이든 마찬가지예요. 유튜브나 빌리빌리의 영어 학습자용 영상(Evie의 영상처럼)도 어려울 수 있고, 자막을 끄면 보고 있는 내용의 80%도 이해하지 못해요.',
+     '말을 할 때는 <b>간단한 표현으로 간단한 주제</b>에 대해 이야기할 수 있어요. 자기소개를 하고 어디 출신인지 말할 수 있고, ‘to go’, ‘to be’, ‘to like’ 같은 동사가 가장 자신 있어요.',
+     '말하거나 들을 때 머릿속에서 자주 <b>모국어를 영어로 번역</b>하고 있어요. 그래서 다른 사람과 이야기할 때 자주 얼어붙어요. 상대가 하는 말을 이해하지 못하고, 알맞은 단어도 떠오르지 않거든요.' ] },
+    { t:'해야 할 일', ul:[
+     '학습자용 자료를 <b>자막 없이</b> <b>아주 많이 들으세요</b>. 들리는 내용의 60%밖에 이해하지 못해도 괜찮아요. 이 단계에서 가장 중요한 목표는 뇌에서 영어로 생각하는 부분을 키우고, 그것을 모국어로부터 떼어 놓는 거예요. 자막을 켜고 영어를 보는 건 보조 바퀴를 달고 자전거를 타는 것과 비슷해요. 더 쉽게 느껴질 수는 있지만, 현실 세계에는 자막이 없어요. 자막 없이 자신감을 키워야 해요! 이건 정말 중요해요!',
+     '<b>타이머를 맞추고</b> 하루에 최소 1시간, 가능하면 2시간 들으세요. <b>자막 없이</b> 들으세요. 대화에 도움이 되도록 뇌에서 영어로 생각하는 부분을 키우는 데 집중하고 있으니까요.',
+     '<b>영어 학습자를 위해 만든 영상을 찾으세요</b> (크리에이터 목록 참고). 요리 영상, 브이로그, 게임 영상 같은 게 가장 쉬울 거예요. 이 단계에서는 팟캐스트나 한 사람이 시각적인 활동 없이 말만 하는 영상은 더 어려우니 피하세요.',
+     '<b>말하기를 연습하세요</b>. 하지만 주로 혼자서요. 자신감과 유창함을 조금씩 키워 가세요. 매주 주제를 활용해서 답을 소리 내어 말해 보세요. 실수를 너무 분석하거나 문법을 너무 걱정하지 마세요 – 문법은 그렇게 중요하지 않고, 우리의 목표는 얼어붙지 않고 말하는 거예요.' ],
+     tip:'<b>스스로 테스트해 보세요:</b> 실력이 느는 걸 확인하는 좋은 방법은 학습자용 팟캐스트(저도 하나 있어요)를 찾아서 한 에피소드를 듣고 얼마나 이해하는지 보는 거예요. 자막 없이 이해한 비율(%)을 적어 두세요. 이 학습 계획을 따른 다음, 1개월 후에 같은 팟캐스트를 다시 듣고 더 많이 이해하는지 확인해 보세요.' } ],
+   skool:[['Listening practice course', '특히 브이로그와 유튜브 영상'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'레벨 2', cefr:'대략 A2 상위, B1 하위', place:'마을',
+   focus:'계속 들으세요. 아주 많이 들으세요.',
+   aim:'학습자용 콘텐츠를 95% 이해하고 아주 편하게 느끼는 것.',
+   tabs:[
+    { t:'지금 나의 상태', ul:[
+     '이전 레벨과 아주 비슷하지만, 이제 <b>영어에 대한 감각</b>이 조금씩 생기고 있어요.',
+     '학습자용 영상을 <b>자막 없이 80% 정도</b> 이해할 수 있고, 영어 학습자용 팟캐스트에도 자신감이 붙고 있어요. 집중해서 들으면 이해할 수 있어요.',
+     '<b>혼자 있을 때는 말하기가 쉬워지고</b> 있지만, 실제로 사람을 만나면 아직 얼어붙어요. 머릿속이 하얘져서 말을 못 하는 느낌이에요.',
+     '이 단계에서는 사람들과 대화하는 게 의욕을 꺾을 수 있어요.' ] },
+    { t:'해야 할 일', p:[ '당황하지 마세요. 당신은 분명히 올바른 방향으로 나아가고 있고, 아주 잘하고 있어요.' ], ul:[
+     '<b>계속 들으세요. 아주 많이 들으세요.</b> 다른 일을 하면서 팟캐스트를 많이 들으세요.',
+     '<b>아직은 문법</b>이나 실수를 고치는 것에 너무 신경 쓰지 마세요 – 그냥 듣고, 듣고, 또 들으세요.',
+     '매주 주제 질문을 활용해서 <b>매주 혼자 말하기</b>를 계속하세요.',
+     '학습자용 콘텐츠를 <b>95% 이해하고</b> 아주 편하게 느낄 때까지 계속하세요.' ] } ],
+   skool:[['Listening practice course', '특히 팟캐스트 에피소드'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'레벨 3', cefr:'대략 B1 상위', place:'장이 서는 소도시',
+   focus:'학습자용 콘텐츠에서 벗어나 쉬운 원어민 콘텐츠로 도약하세요.',
+   aim:'Evie가 팟캐스트에서 ‘원어민 속도’로 말하는 걸 문제없이 이해하는 것.',
+   tabs:[
+    { t:'지금 나의 상태', ul:[
+     '이 단계에서는 자막이 없어도 <b>학습자용 콘텐츠는 문제없어요</b>. 학습자를 위해 쉽게 만든 영어나 또렷하게 말하는 영어는 이해할 수 있어요.',
+     '누군가 나에게 말하면 이해하고 <b>대답할 수 있어요</b>. 실수가 많고, 혼자 말할 때보다 서툴게 들리겠지만, 대답은 할 수 있어요.',
+     '주로 <b>간단한 문장 구조</b>와 현재·과거 시제에 자신이 있어요.',
+     '답을 준비하면 가정법 같은 다른 시제도 쓸 수 있지만, 집중과 준비가 필요하고 아주 자연스럽지는 않아요.' ] },
+    { t:'해야 할 일', groups:[
+     { h:'말하기', ul:[
+      '말하기에 대한 자신감을 계속 키워야 해요. 그리고 이제는 <b>더 의식적으로</b> 해 보세요.',
+      '녹음 없이 매일 혼자 말하는 연습을 계속하면서, <b>말하는 걸 녹음하는 것</b>도 시작하세요.',
+      '<b>회화 모임 이벤트</b>에 참여하는 것도 고려해 보세요. 다만 자신감을 갖기 위해 답을 미리 준비해야 할 거예요.' ] },
+     { h:'듣기', ul:[
+      '듣기는 여전히 시간의 <b>아주 큰 부분</b>을 차지해야 해요. 하지만 이제는 학습자용 콘텐츠에서 벗어나 <b>쉬운 원어민 콘텐츠</b>를 듣는 쪽으로 도약해야 해요.',
+      '연애 리얼리티 프로그램, 유튜버 브이로그, 메이크업 루틴, 게임 영상 등은 비교적 쉽게 느껴질 거예요.',
+      '영어와 단어를 많이 공유하는 언어(로망스어 등)를 쓴다면, 다큐멘터리나 과학 관련 콘텐츠도 이해할 수 있을지 몰라요.',
+      '어렵게 느껴지겠지만, 학습자용 콘텐츠를 넘어 더 복잡한 콘텐츠로 나아가 보세요.' ] },
+     { h:'읽기', ul:[
+      '이 단계에서 읽기는 <b>정말 중요해요</b>. 문법 실력이 늘고 어휘가 넓어지거든요.',
+      '<i>The Curious Incident of the Dog in the Night-Time</i>처럼 학습자가 읽기 쉬운 책이 가장 좋아요.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'중급\n정체기', cefr:'대략 B1과 B2 사이', place:'거친 바다',
+   focus:'어떤 주제든 좋아하는 콘텐츠를 찾아서 계속 시도하세요.',
+   aim:'내가 할 수 있는 것에 집중하면서 긍정적인 마음을 유지하세요!',
+   tabs:[
+    { t:'왜 어렵게 느껴질까', ul:[
+     '학습자용 콘텐츠에서 원어민 콘텐츠로 넘어가는 시기라서 <b>큰 충격</b>으로 느껴질 수 있어요.',
+     '영어를 처음 배울 때는 더 빨리 늘어요. 이 시점에서는 실력이 더디게 늘고, 아무것도 효과가 없는 것처럼 느껴질 거예요. <b>효과가 있다고 믿으세요.</b>',
+     '가장 어려운 점 중 하나는 원어민 콘텐츠에 모르는 <b>구동사(phrasal verbs)와 표현</b>이 훨씬 많다는 거예요. 괜찮아요, 곧 익숙해질 거예요. 하지만 이게 학습자용 콘텐츠와 원어민 콘텐츠 사이의 가장 큰 충격이에요.',
+     '<b>사람들이 가장 많이 하는 실수는 여기서 멈추는 거예요.</b> 이렇게 오래 공부했으니 이제 어렵지 않아야 한다고 느끼는 사람이 많아요. 미안하지만, 계속 어렵게 느껴질 거예요!' ] },
+    { t:'헤쳐 나가는 법', ul:[
+     '어떤 주제든 <b>좋아하는 콘텐츠를 찾아서</b> 계속 시도하세요. 모국어로 즐겨 보는 콘텐츠를 떠올리고, 그걸 영어로 보기 시작하세요.',
+     '새로운 구동사나 표현을 만날 때마다 <b>자막을 켜고</b> 머릿속에 메모하거나, 같은 뜻의 영어 동사를 떠올려 본 다음 계속 보세요.',
+     '<b>동기부여를 높게</b> 유지하세요.',
+     '내가 <b>할 수 있는</b> 것에 집중하면서 긍정적인 마음을 유지하세요! 예전의 나라면 지금 할 수 있는 걸 하게 되는 날을 꿈꿨을 거예요!' ] } ] },
+  l4:{ label:'레벨 4', cefr:'대략 B2 하위', place:'도시',
+   focus:'내 대답과 목표를 생각해 보고, 그에 맞게 다음 진로를 선택하세요.',
+   tabs:[
+    { t:'지금 나의 상태', ul:[
+     'Evie가 팟캐스트에서 ‘원어민 속도’로 말하는 걸 <b>문제없이</b> 이해할 수 있어요.',
+     '<b>원어민 콘텐츠</b>를 보고, 좋아하는 크리에이터도 몇 명 있을 거예요. 줄거리가 있는 드라마(픽션)는 아직 어렵지만, 집중하고 가끔 자막을 쓰면 볼 수 있어요.',
+     '<b>어떤 주제든</b> 이야기할 수 있고, 가끔 작은 실수를 하는 정도예요. 섬세함이나 뉘앙스, 특정한 문법 구조가 필요한 복잡한 주제도 이야기할 수 있지만, 생각할 시간이 필요할 수 있어요.',
+     '영어로 친구를 사귀거나 일을 할 수 있지만, 내 영어 실력과 모국어로 표현하는 방식 사이에 <b>차이</b>를 느낄 거예요. 그래서 답답할 때도 있고, 지금 수준에 만족할 때도 있을 거예요.',
+     '한 번도 이야기해 본 적 없는 주제를 만나면 어휘가 부족하다고 느끼겠지만, 어떻게든 돌아서 표현할 수 있어요.' ] },
+    { t:'해야 할 일', p:[ '여기서 설명하는 건 실용적인 수준의 영어예요. 무엇이 어렵고 무엇을 잘하는지는 사람마다, 그리고 각자의 경험에 따라 달라요.' ],
+     ask:'이 단계의 학습자들에게 저는 자주 이렇게 물어요: <b>학문적인 주제와 일상적인 주제나 스몰토크 중, 어느 쪽을 말할 때 더 자신 있나요?</b> 내 대답과 목표를 생각해 보고, 그에 맞게 다음 진로를 선택하세요.',
+     groups:[ { h:'모든 진로에 공통', ul:[
+      '모든 진로에 공통으로 해당하는 건 <b>읽기, 그것도 아주 많이 읽기</b>예요. 소리 내어 읽는 것도 좋아요. 어휘와 문법 실력이 모두 늘어나니 정말 중요해요!',
+      '<b>계속 말하세요</b>. 많이 말하세요.' ] } ] } ] },
+  exam:{ label:'시험 준비 /\nC1 도전', place:'대학교', hint:'B2나 C1 시험을 볼 계획일 수도 있어요',
+   focus:'문법 실수를 고치는 데 집중하세요.',
+   tabs:[
+    { t:'이런 분께', p:[ '대화를 할 수 있고 많은 상황에서 문제없이 지낼 수 있지만, 아직 문법 실수가 많을 수 있어요. 시험에서는 이게 발목을 잡을 거예요. B2나 C1 시험을 볼 계획일 수도 있어요.' ] },
+    { t:'해야 할 일', ul:[
+     '<b>문법 실수를 고치는 데 집중하세요.</b> 내 목소리를 녹음해서 어떻게 들리는지, 어떤 실수를 하는지 확인하고, 그걸 고치기 위한 연습을 의식적으로 하세요. 문장을 써 보고, 확인하고 등등.',
+     '<i>A Christmas Carol</i>처럼 조금 지루할 수도 있는 <b>옛날 문학 작품을 읽으세요</b>. 새로운 단어가 나오면 적어 두고, 서로 다른 3개의 문장에서 써 본 다음 AI로 확인하세요.',
+     'Coffee Hour를 활용해서 차분히 앉아 잘 짜이고 정리된 <b>답변을 구성해 보세요</b>. 시험에서 발표하듯이 말하는 연습을 하세요. <b>스크립트를 외우고</b> 문장 시작 표현(sentence openers)을 반복해서 써 보세요. ‘Weekly Topics’ 강좌에 문장 시작 표현 PDF가 있어요!',
+     '<b>자막 없이 계속 들으세요</b>. 나에게 도전이 되는 드라마를 찾아서 꾸준히 노력하세요.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'해외 이주 /\n일상 영어', place:'바닷가 마을', hint:'학문적인 영어보다 스몰토크와 일상 대화가 더 어렵다면',
+   focus:'영어로 자신감 있고 친근하게 말할 수 있도록 집중하세요.',
+   tabs:[
+    { t:'이런 분께', p:[
+     '학문적인 영어보다 스몰토크와 가벼운 대화가 더 어렵다면 이렇게 공부하세요. 영어로 자신감 있고 친근하게 말할 수 있도록 집중하세요.',
+     '문법 강좌에는 예의 바르게 말하는 법에 대한 단원도 있으니 한번 살펴보세요. 하지만 주로 자신감 있고 친근하게 말하는 데 집중하세요. 사람들은 문법 실수를 너그럽게 넘겨 줄 수 있어요!',
+     '그 문화에 녹아드는 것, 그리고 사람들이 함께 있고 싶어 하는 사람이 되는 데 집중하세요.' ] },
+    { t:'해야 할 일', ul:[
+     '<b>문화에 대해 배우세요.</b> 요즘 무엇이 유행하는지 찾아보고 알아 두세요.',
+     '<b>코미디를 보세요</b>. 코미디 프로그램과 스탠드업 코미디요.',
+     '<b>예의 바르게 말하는 법과 강하게 밀어붙이는 법을 배우세요.</b> 말투, 태도, 억양을 생각해 보세요. 영어 사용자는 당신의 보디랭귀지를 어떻게 받아들일까요?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'비즈니스 영어', place:'비즈니스 지구', hint:'주로 취업을 위해 영어가 필요하다면',
+   focus:'자신감 있게 말하고 내 생각을 표현할 수 있도록 하세요.',
+   tabs:[
+    { t:'이런 분께', p:[
+     '주로 취업을 위해 영어가 필요하다면, 내 업계의 핵심 단어와 표현을 배우는 데 집중하세요. AI가 도움이 될 거예요.',
+     '일상 영어와 스몰토크도 더 배우는 걸 잊지 마세요 – 동료와의 관계를 쌓는 데 꼭 필요해요!',
+     '가장 중요한 건 자신감 있게 말하고 내 생각을 표현할 수 있게 되는 거예요.' ] },
+    { t:'해야 할 일', ul:[
+     '비즈니스 영어와 일상 영어 둘 다 중요해요. 호감을 얻고, 스몰토크를 하고, 사람들과 잘 지내고, 친근해야 해요.',
+     '<b>명확하게</b> 말하는 법과 <b>논리적으로 주장하는</b> 법도 배우세요.',
+     '<b>간단하고 명확한 영어를 배우세요.</b> 어려운 어휘가 필요하다고 생각하는 함정에 빠지지 마세요. 최고의 비즈니스 영어는 간단하고 이해하기 쉬운 영어예요. ‘C1’ 영어를 가르치는 영상은 피하세요 – 직장에서는 별로 가치가 없어요!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', '특히 말투와 음높이에 집중!'], ['Weekly topic', '짧은 문장을 쓰고 명확하게 말하는 데 특히 집중하면서 질문에 답해 보세요. 답변을 녹음해서 어떻게 들리는지 확인하세요!']] },
+  trop:{ label:'레벨 5', cefr:'대략 C1 이상', place:'열대 섬',
+   focus:'이 단계에서는 정말로 지금 할 수 있는 것을 즐기기만 하면 돼요.',
+   tabs:[
+    { t:'지금 나의 상태', ul:[
+     '더 복잡한 문장 구조를 쓸 때도 문법 실수를 <b>거의 하지 않아요</b>.',
+     '<b>어떤 주제의 어떤 질문</b>에도 답할 수 있고, 영어로 학술적인 수준의 논문을 써서 발표할 수도 있어요.',
+     '어떤 학위 과정이든 공부할 수 있고, 다른 학생들과 대등하게 해낼 수 있어요.' ] },
+    { t:'해야 할 일', p:[
+     '이 단계에서는 정말로 <b>지금 할 수 있는 것을 즐기기만</b> 하면 돼요.',
+     '하지만 더 발전하고 도전하고 싶다면, 아직 다듬을 수 있는 <b>영어의 빈틈</b>이 남아 있을 수 있어요. 예를 들면:' ], ul:[
+     '옛날 영어(역사적인 영어)',
+     '아이들이 쓰는 영어',
+     '장애나 언어 장애가 있는 사람들이 쓰는 영어',
+     '일반적인 미디어에서 잘 다뤄지지 않는 집단의 영어 (노동자 계층 억양, 지역 억양, 다양한 민족 집단이 쓰는 특유의 언어)',
+     '2000년 이전의 영화',
+     '슬랭' ] } ] } } };
+
+L10N.zh = { name:'中文（简体）', code:'zh-CN', dir:'ltr',
+ ui:{
+  sub:'学习路线图', search:'搜索岛屿…  ( / )', visited:'已到访', seen:'已到访', wholeMap:'全景地图', guide:'指南', back:'返回', trail:'足迹：',
+  legend:'地图图例', islands:'岛屿', routes:'路线', mmcap:'点击查看全景地图',
+  focus:'重点', aim:'目标', remember:'记住', skoolTab:'Skool 资源', skoolLead:'这一站最有用的 Skool 内容：',
+  onward:'前进路线', leading:'来到这里的路线', endPath:'这条路到这里就结束了。', start:'旅程从这里开始。', endMap:'你已经到达路线图的终点。好好欣赏风景吧！',
+  kind:{ level:'岛屿', path:'方向岛', storm:'惊涛骇浪中的礁石小岛' },
+  bySea:'乘船穿过惊涛骇浪', byPlane:'乘飞机', choose:'选择你的方向',
+  toastNew:'抵达新岛屿：<b>{name}</b>（{n}/{t}）', toastStorm:'⚠ <b>惊涛骇浪！</b>在这里进步会感觉变慢。相信它一直在起作用。', toastAll:'<b>所有岛屿都去过了！</b>你已经看完了整张路线图。',
+  introTitle:'你的英语之旅', introSub:'Evie’s English Club 学习路线图和学习计划', introLine:'点击每座岛屿，一级一级往前走。', begin:'从第 1 级开始', seeMap:'查看全景地图',
+  noResult:'没有这个名字的岛屿…', cart2:'学习路线图', cart3:'从乡村到城市',
+  keys:['通往下一阶段的桥（箭头指示方向）', '乘船穿越惊涛骇浪', '双向桥', '乘飞机'] },
+ edges:{ 'l1>l2':'不看字幕\n也能听懂英语', 'l2>l3':'学习者内容\n能懂 95%', 'l3>plat':'迈向\n母语者内容', 'plat>l4':'努力保持\n高昂的动力', 'casual>trop':'坐飞机\n去热带岛屿', 'biz>casual':'商务英语和日常英语\n都很重要' },
+ nodes:{
+  l1:{ label:'第 1 级', cefr:'大约 A2', place:'乡村',
+   focus:'不开字幕，大量收听给学习者的材料。',
+   aim:'不看字幕也能听懂英语，并且能让别人听懂你。',
+   tabs:[
+    { t:'你现在的水平', ul:[
+     '你很可能在学校学过英语，所以你最强的技能大概是<b>阅读</b>，而且你能理解很多英语语法。',
+     '但是，<b>没有字幕时你很难听懂英语</b>，不管是母语字幕还是英文字幕。就连 YouTube 或 B 站上给英语学习者的视频（比如 Evie 的视频）也可能有难度；如果关掉字幕，你能听懂的内容不到 80%。',
+     '如果你开口说，你能<b>用简单的句子聊简单的话题</b>。你能介绍自己、说出自己来自哪里，最有把握的是 ‘to go’、‘to be’ 和 ‘to like’ 这样的动词。',
+     '你说话或听的时候，大脑经常在<b>把母语翻译成英语</b>。所以你和别人说话时经常会卡住：你听不懂对方在说什么，也想不出合适的词。' ] },
+    { t:'该做什么', ul:[
+     '<b>不开字幕</b>，<b>大量收听</b>给学习者的材料，就算你只能听懂 60% 也没关系。在这个阶段，我们的头号目标是培养大脑中用英语思考的那一部分，并让它和母语分开。开着字幕看英语内容，有点像骑带辅助轮的自行车。它会让事情变简单，但现实世界里是没有字幕的。你需要在没有字幕的情况下建立自信！这一点非常重要！',
+     '<b>设个计时器</b>，每天至少听 1 小时，最好 2 小时。听的时候<b>不开字幕</b>，因为我们的重点是培养大脑中用英语思考的部分，帮助你在对话中应对自如。',
+     '<b>找专门给英语学习者做的视频</b>（看看创作者列表）。做饭视频、Vlog 和游戏视频会最容易。这个阶段先避开播客，或者只有一个人在说话、没有任何画面动作的视频，因为它们更难。',
+     '<b>练习说</b>，但主要是自己对自己说。慢慢建立自信和流利度。每周用每周话题，把你的回答大声说出来。不要过度分析自己的错误，也不要太担心语法 – 语法没那么重要，我们的目标是开口不卡壳。' ],
+     tip:'<b>测一测自己：</b>想看到自己的进步，一个好办法是找一个给学习者的播客（我就有一个），听一集，看看自己能听懂多少。把不开字幕能听懂的百分比写下来。按这个学习计划练习 1 个月后，再听一次同一个播客，看看是不是能听懂更多。' } ],
+   skool:[['Listening practice course', '尤其是 Vlog 和 YouTube 视频'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'第 2 级', cefr:'大约 A2 高阶、B1 低阶', place:'村庄',
+   focus:'继续听，大量地听。',
+   aim:'学习者内容能听懂 95%，而且听起来很轻松。',
+   tabs:[
+    { t:'你现在的水平', ul:[
+     '和上一级很像，但你现在开始培养出更多的<b>英语语感</b>了。',
+     '不开字幕时，给学习者的视频你能听懂<b>大约 80%</b>，听英语学习者播客也越来越有信心。只要专心听，你就能听懂。',
+     '<b>一个人的时候说英语越来越容易</b>，但在现实生活中见到人时你还是会卡住。感觉大脑一片空白，什么都说不出来。',
+     '在这个阶段，和别人聊天可能会让你很受打击。' ] },
+    { t:'该做什么', p:[ '别慌，要知道你绝对走在正确的方向上，而且你做得非常好。' ], ul:[
+     '<b>继续听，大量地听。</b>做别的事情的时候，多听播客。',
+     '<b>还是不要太担心语法</b>，也不要太在意纠正错误 – 就是听、听、再听。',
+     '用每周话题的问题，<b>每周继续自己练习说</b>。',
+     '一直坚持，直到学习者内容你能<b>听懂 95%</b>，而且觉得很轻松。' ] } ],
+   skool:[['Listening practice course', '尤其是播客节目'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'第 3 级', cefr:'大约 B1 高阶', place:'集市小镇',
+   focus:'从学习者内容迈向比较简单的母语者内容。',
+   aim:'能毫无问题地听懂 Evie 在播客里用‘母语语速’说话。',
+   tabs:[
+    { t:'你现在的水平', ul:[
+     '在这个阶段，就算没有字幕，<b>学习者内容对你也没问题</b>。如果英语是为学习者简化过的，或者说得很清楚，你都能听懂。',
+     '别人跟你说话时你能听懂，并且<b>能回答</b>。你会犯很多错误，听起来也会比你自言自语时差，但你能回答。',
+     '你最有把握的是<b>简单的句型</b>，以及现在时和过去时。',
+     '如果提前准备好答案，你也能用一些其他时态，比如条件句，但这需要专注和准备，说起来也不太自然。' ] },
+    { t:'该做什么', groups:[
+     { h:'口语', ul:[
+      '你需要继续建立说英语的自信，并且开始<b>更有意识地</b>去练。',
+      '继续每天不录音地自己练习说，同时也<b>开始给自己的口语录音</b>。',
+      '可以考虑参加我们的<b>口语交流活动</b>，不过你可能需要提前准备好答案，才会更有信心。' ] },
+     { h:'听力', ul:[
+      '听力仍然应该占你时间的<b>一大部分</b>。不过现在，你应该从学习者内容迈出去，改听<b>比较简单的母语者内容</b>。',
+      '恋爱真人秀、YouTuber 的 Vlog、化妆教程和游戏视频，对你来说都会比较容易。',
+      '如果你的母语和英语有很多共同词汇（比如罗曼语族的语言），你也许还能听懂纪录片和科普内容。',
+      '这会有挑战，但要努力越过学习者内容，去接触更复杂的内容。' ] },
+     { h:'阅读', ul:[
+      '在这个阶段，阅读<b>非常重要</b>，它能帮助你提高语法、扩大词汇量。',
+      '对学习者比较友好的书，比如 <i>The Curious Incident of the Dog in the Night-Time</i>，最适合你。' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'中级\n瓶颈期', cefr:'大约介于 B1 和 B2 之间', place:'惊涛骇浪',
+   focus:'找到你喜欢的内容，什么主题都行，然后坚持尝试。',
+   aim:'把注意力放在你“能做到”的事情上，保持乐观！',
+   tabs:[
+    { t:'为什么会觉得难', ul:[
+     '因为你正在从学习者内容转向母语者内容，这可能会让你觉得<b>非常不适应</b>。',
+     '在英语学习的初期，你进步得比较快。到了这个阶段，进步会变慢，你会觉得什么都没用。<b>相信它是有用的。</b>',
+     '最难的一点是，母语者内容里有多得多你不认识的<b>短语动词（phrasal verbs）和表达</b>。没关系，你会慢慢习惯的，但这会是学习者内容和母语者内容之间最大的落差。',
+     '<b>大家最常犯的错误，就是在这个时候放弃。</b>很多人觉得自己已经学了这么久，不应该再觉得难了。抱歉，接下来还是会觉得难！' ] },
+    { t:'如何渡过', ul:[
+     '<b>找到你喜欢的内容</b>，什么主题都行，然后坚持尝试。想想你平时用母语喜欢看什么，然后开始看英语版的。',
+     '每次遇到新的短语动词或表达，就<b>打开字幕</b>，在心里记一下，或者想一个意思相同的英语动词，然后继续往下看。',
+     '努力保持<b>高昂的动力</b>。',
+     '把注意力放在你<b>能做到</b>的事情上，保持乐观！以前的你，一定曾梦想着能做到你现在能做的事！' ] } ] },
+  l4:{ label:'第 4 级', cefr:'大约 B2 低阶', place:'城市',
+   focus:'想想你的答案和你的目标，然后选择适合你的下一条路。',
+   tabs:[
+    { t:'你现在的水平', ul:[
+     '你能<b>毫无问题地</b>听懂 Evie 在播客里用‘母语语速’说话。',
+     '你会看<b>母语者内容</b>，也许还有几个喜欢的创作者。有剧情的剧集（虚构类）仍然有挑战，但只要你专心、偶尔开一下字幕，就能看。',
+     '你能谈论<b>任何话题</b>，只是偶尔会有小错误。需要细腻表达、微妙语气或特定语法结构的复杂话题你也能谈，但可能需要想一想。',
+     '你可以用英语交朋友，也可以用英语工作，但你会感觉到自己的英语水平和用母语表达之间还有<b>差距</b>。有时你会为此感到沮丧，有时又会对现在的水平感到满意。',
+     '有时你会遇到从来没聊过的话题，会明显感到词汇不够，但你能绕过去把意思表达出来。' ] },
+    { t:'该做什么', p:[ '这里描述的是一种能实际使用的英语水平。你哪方面有困难、哪方面擅长，取决于你自己和你的经历，每个人都不一样。' ],
+     ask:'我经常问这个阶段的学习者：<b>你在谈论学术话题时更自信，还是在聊日常话题和闲聊时更自信？</b>想想你的答案和你的目标，然后选择适合你的下一条路。',
+     groups:[ { h:'适用于所有方向', ul:[
+      '不管走哪条路，你都应该<b>阅读，大量阅读</b>。也要大声朗读。这会提高你的词汇和语法，所以非常重要！',
+      '<b>继续说</b>，多说。' ] } ] } ] },
+  exam:{ label:'参加考试 /\n冲刺 C1', place:'大学', hint:'你可能正打算参加 B2 或 C1 考试',
+   focus:'专注于纠正你的语法。',
+   tabs:[
+    { t:'适合谁', p:[ '虽然你已经能对话，在很多场合都应付得来，但你可能还是会犯很多语法错误。这在考试中会拖你的后腿。你可能正打算参加 B2 或 C1 考试。' ] },
+    { t:'该做什么', ul:[
+     '<b>专注于纠正你的语法。</b>给自己录音，听听自己说得怎么样、犯了哪些错误，然后有针对性地做练习来改正。写句子，检查，等等。',
+     '<b>读一些较老的文学作品</b>，就算可能有点枯燥，比如 <i>A Christmas Carol</i>。遇到新单词时，把它写下来，用它造 3 个不同的句子，再用 AI 检查。',
+     '利用 Coffee Hour，认真坐下来<b>组织答案</b>，让它设计合理、条理清晰。像在考试中陈述一样练习把它们说出来。<b>把稿子背下来</b>，反复练习使用句子开头语（sentence openers）。‘Weekly Topics’ 课程里有一份句子开头语的 PDF！',
+     '<b>继续听</b>，不开字幕。找能挑战你的剧集，坚持下去。' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'移居国外 /\n日常英语', place:'海滨小镇', hint:'如果你觉得闲聊和日常对话比学术英语更难',
+   focus:'专注于能自信、友好地说英语。',
+   tabs:[
+    { t:'适合谁', p:[
+     '如果你觉得闲聊和日常对话比学术英语更难，就用这种方式学习。专注于能自信、友好地说英语。',
+     '可以看看语法课程，里面有讲礼貌表达的单元，但主要还是专注于能自信、友好地说话。别人是可以包容语法错误的！',
+     '专注于能融入当地文化，成为一个大家都喜欢相处的人。' ] },
+    { t:'该做什么', ul:[
+     '<b>了解文化。</b>看看现在流行什么，并去了解它。',
+     '<b>看喜剧</b>，喜剧节目和单口喜剧都可以。',
+     '<b>学会怎么礼貌地说话，以及怎么强势地坚持。</b>想想你的语气、态度和语调。说英语的人会怎么理解你的肢体语言？' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'商务英语', place:'商务区', hint:'如果你学英语主要是为了找工作',
+   focus:'确保你说话时有自信，并且能表达自己。',
+   tabs:[
+    { t:'适合谁', p:[
+     '如果你学英语主要是为了找工作，就专注于学习你所在行业的关键词和表达。AI 可以帮你做这件事。',
+     '别忘了也要多学日常英语和闲聊 – 这是和同事建立关系的关键！',
+     '最主要的是确保你说话时有自信，并且能表达自己。' ] },
+    { t:'该做什么', ul:[
+     '商务英语和日常英语都很重要。你需要讨人喜欢、会闲聊、和别人相处融洽、平易近人。',
+     '还要学会如何<b>表达清楚</b>，以及如何<b>据理力争</b>。',
+     '<b>学习简单、清楚的英语。</b>不要陷入“必须用复杂词汇”的误区。最好的商务英语就是简单易懂的英语。避开那些教你“C1”英语的视频 – 它们在职场上并没有什么价值！' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', '特别注意语气和音高！'], ['Weekly topic', '回答问题时，特别注意使用短句、表达清楚。把你的回答录下来，听听自己听起来怎么样！']] },
+  trop:{ label:'第 5 级', cefr:'大约 C1 及以上', place:'热带岛屿',
+   focus:'到了这个阶段，你真的只需要好好享受你能做到的一切。',
+   tabs:[
+    { t:'你现在的水平', ul:[
+     '即使使用更复杂的结构，你也<b>很少犯语法错误</b>。',
+     '你能回答<b>任何话题的任何问题</b>，还能用英语撰写并发表学术水平的论文。',
+     '你可以攻读任何学位，并且表现得和其他人一样有竞争力。' ] },
+    { t:'该做什么', p:[
+     '到了这个阶段，你真的只需要<b>好好享受你能做到的一切</b>。',
+     '不过，如果你还想继续提高、挑战自己，你的英语可能还有一些<b>漏洞</b>可以去弥补，比如：' ], ul:[
+     '历史上的英语',
+     '儿童说的英语',
+     '残障人士或有言语障碍的人说的英语',
+     '在主流媒体中较少出现的群体的英语（工人阶级口音、地方口音、不同族群特有的语言）',
+     '2000 年以前的电影',
+     '俚语' ] } ] } } };
+
+L10N.ru = { name:'Русский', code:'ru', dir:'ltr',
+ ui:{
+  sub:'учебная дорожная карта', search:'Найти остров…  ( / )', visited:'посещено', seen:'посещён', wholeMap:'Вся карта', guide:'Гид', back:'Назад', trail:'Маршрут:',
+  legend:'Легенда карты', islands:'ОСТРОВА', routes:'МАРШРУТЫ', mmcap:'нажмите, чтобы открыть всю карту',
+  focus:'Фокус', aim:'Цель', remember:'Помните', skoolTab:'В Skool', skoolLead:'Самые полезные разделы Skool на этом этапе:',
+  onward:'Куда дальше', leading:'Откуда сюда ведут пути', endPath:'Здесь этот путь заканчивается.', start:'Отсюда начинается путешествие.', endMap:'Вы дошли до конца дорожной карты. Наслаждайтесь видом!',
+  kind:{ level:'Остров', path:'Остров-направление', storm:'Скалистый островок в бурных водах' },
+  bySea:'на лодке, через бурные воды', byPlane:'на самолёте', choose:'выберите свой путь',
+  toastNew:'Новый остров: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>Бурные воды!</b> Здесь прогресс кажется медленнее. Верьте, что он есть.', toastAll:'<b>Вы побывали на всех островах!</b> Вы увидели всю дорожную карту.',
+  introTitle:'Ваше путешествие в английский', introSub:'Учебная дорожная карта и план занятий Evie’s English Club', introLine:'Нажимайте на острова, чтобы переходить от уровня к уровню.', begin:'Начать с уровня 1', seeMap:'Посмотреть всю карту',
+  noResult:'Острова с таким названием нет…', cart2:'Дорожная карта', cart3:'из деревни в город',
+  keys:['мост к следующему этапу (стрелки показывают направление)', 'переправа через бурные воды на лодке', 'мост в обе стороны', 'перелёт на самолёте'] },
+ edges:{ 'l1>l2':'Понимать английский\nбез субтитров', 'l2>l3':'понимать 95%\nучебного контента', 'l3>plat':'переход к\nконтенту для носителей', 'plat>l4':'Старайтесь не\nтерять мотивацию', 'casual>trop':'Летите на самолёте\nна тропический остров', 'biz>casual':'Важен и деловой,\nи разговорный английский' },
+ nodes:{
+  l1:{ label:'Уровень 1', cefr:'Примерно A2', place:'Деревня',
+   focus:'Слушайте ОЧЕНЬ МНОГО учебных материалов без субтитров.',
+   aim:'Понимать английский без субтитров — и чтобы вас понимали.',
+   tabs:[
+    { t:'Где вы сейчас', ul:[
+     'Скорее всего, вы учили английский в школе, поэтому ваш самый сильный навык — это, вероятно, <b>чтение</b>, и вы понимаете многое в английской грамматике.',
+     'Однако вам <b>трудно понимать английский без субтитров</b> — неважно, на родном языке они или на английском. Даже видео для изучающих английский на YouTube или Bilibili (например, видео Evie) могут даваться с трудом, а если выключить субтитры, вы понимаете меньше 80% того, что смотрите.',
+     'Если вы говорите, то можете обсуждать <b>простые темы простыми фразами</b>. Вы можете представиться и сказать, откуда вы, и увереннее всего чувствуете себя с глаголами вроде ‘to go’, ‘to be’ и ‘to like’.',
+     'Когда вы говорите или слушаете, ваш мозг часто <b>переводит с родного языка</b> на английский. Поэтому в разговоре с другим человеком вы часто зависаете: не понимаете, что вам говорят, и не можете подобрать нужные слова.' ] },
+    { t:'Что делать', ul:[
+     '<b>Слушайте ОЧЕНЬ МНОГО</b> учебных материалов <b>без субтитров</b>, даже если понимаете только 60% услышанного. На этом этапе наша главная цель — развить ту часть мозга, которая думает по-английски, и отделить её от родного языка. Смотреть английский с субтитрами — это немного как кататься на велосипеде с дополнительными колёсиками. Так может быть проще, но в реальной жизни субтитров нет. Вам нужно набраться уверенности без них! Это очень важно!',
+     '<b>Поставьте таймер</b> минимум на 1 час в день, а лучше на 2. Слушайте <b>без субтитров</b>, потому что мы сосредоточены на развитии той части мозга, которая думает по-английски, — это поможет вам в разговорах.',
+     '<b>Найдите видео, созданные для изучающих английский</b> (смотрите список авторов). Проще всего будут кулинарные видео, влоги и видео про игры. На этом этапе избегайте подкастов и видео, где один человек просто говорит и ничего не происходит визуально, — они сложнее.',
+     '<b>Практикуйте речь</b>, но в основном сами с собой. Начинайте набираться уверенности и беглости. Каждую неделю используйте темы недели и проговаривайте ответы вслух. Не анализируйте свои ошибки слишком сильно и не переживайте слишком о грамматике – грамматика не так уж важна, а наша цель — говорить и не зависать.' ],
+     tip:'<b>Проверьте себя:</b> хороший способ увидеть прогресс — найти подкаст для изучающих английский (у меня есть свой), послушать один выпуск и посмотреть, сколько вы понимаете. Запишите, сколько процентов вы понимаете без субтитров. Следуйте этому плану, а через месяц послушайте подкаст снова и проверьте, стали ли вы понимать больше.' } ],
+   skool:[['Listening practice course', 'особенно влоги и видео на YouTube'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Уровень 2', cefr:'Примерно высокий A2, низкий B1', place:'Деревушка',
+   focus:'Продолжайте слушать — и слушайте ОЧЕНЬ МНОГО.',
+   aim:'Понимать 95% учебного контента и чувствовать себя с ним очень комфортно.',
+   tabs:[
+    { t:'Где вы сейчас', ul:[
+     'Это очень похоже на предыдущий уровень, но теперь у вас развивается <b>чутьё к английскому</b>.',
+     'Вы понимаете видео для изучающих английский <b>примерно на 80% без субтитров</b> и всё увереннее слушаете подкасты для изучающих английский. Вы понимаете их, если сосредоточиться.',
+     'Говорить становится <b>легче, когда вы одни</b>, но при встрече с человеком в реальной жизни вы всё ещё зависаете. Кажется, будто мозг всё забывает и вы не можете говорить.',
+     'На этом этапе разговоры с людьми могут очень демотивировать.' ] },
+    { t:'Что делать', p:[ 'Не паникуйте и знайте, что вы абсолютно точно двигаетесь в правильном направлении и у вас всё очень хорошо получается.' ], ul:[
+     '<b>Продолжайте слушать — и слушайте ОЧЕНЬ МНОГО.</b> Слушайте много подкастов, пока занимаетесь другими делами.',
+     '<b>По-прежнему не переживайте слишком о грамматике</b> и об исправлении ошибок – просто слушайте, слушайте и слушайте.',
+     '<b>Продолжайте говорить сами с собой</b> каждую неделю, используя вопросы из тем недели.',
+     'Продолжайте, пока не будете понимать <b>95% учебного контента</b> и чувствовать себя с ним очень комфортно.' ] } ],
+   skool:[['Listening practice course', 'особенно выпуски подкаста'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Уровень 3', cefr:'Примерно высокий B1', place:'Торговый городок',
+   focus:'Сделайте шаг от учебного контента к более простому контенту для носителей.',
+   aim:'Без проблем понимать Evie, когда она говорит ‘в темпе носителя’ в выпусках своего подкаста.',
+   tabs:[
+    { t:'Где вы сейчас', ul:[
+     'На этом этапе <b>учебный контент для вас не проблема</b>, даже без субтитров. Вы понимаете английский, когда он упрощён для изучающих или звучит чётко.',
+     'Вы понимаете, когда с вами говорят, и <b>можете ответить</b>. Вы будете делать много ошибок, и это будет звучать хуже, чем когда вы говорите сами с собой, но ответить вы можете.',
+     'Увереннее всего вы чувствуете себя с <b>простыми конструкциями</b> и с настоящим и прошедшим временем.',
+     'Если заранее подготовить ответ, вы можете использовать и другие времена, например условные предложения, но это требует концентрации и подготовки и звучит не очень естественно.' ] },
+    { t:'Что делать', groups:[
+     { h:'Говорение', ul:[
+      'Вам нужно продолжать набираться уверенности в речи и начать делать это <b>более осознанно</b>.',
+      'Продолжайте каждый день говорить сами с собой без записи, но также <b>начните записывать свою речь</b>.',
+      'Подумайте о том, чтобы присоединиться к нашим <b>разговорным встречам</b>, но, скорее всего, вам понадобится заранее подготовить ответы, чтобы чувствовать себя уверенно.' ] },
+     { h:'Аудирование', ul:[
+      'Аудирование по-прежнему должно занимать <b>ОГРОМНУЮ</b> часть вашего времени. Но теперь пора уходить от учебного контента и слушать <b>более простой контент для носителей</b>.',
+      'Реалити-шоу (например, про свидания), влоги ютуберов, видео про макияж и про игры будут для вас проще.',
+      'Если ваш родной язык имеет много общих слов с английским (например, романский язык), вы, возможно, сможете понимать и документальные фильмы, и научно-популярный контент.',
+      'Это будет непросто, но старайтесь выходить за рамки учебного контента к более сложным материалам.' ] },
+     { h:'Чтение', ul:[
+      'На этом этапе чтение <b>ОЧЕНЬ ВАЖНО</b>: оно поможет улучшить грамматику и расширить словарный запас.',
+      'Лучше всего вам подойдут книги, которые проще для изучающих, например <i>The Curious Incident of the Dog in the Night-Time</i>.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'Плато\nсреднего уровня', cefr:'Примерно между B1 и B2', place:'Бурные воды',
+   focus:'Найдите контент, который вам нравится, на любую тему, и продолжайте пробовать.',
+   aim:'Сохраняйте оптимизм, думая о том, что вы УЖЕ МОЖЕТЕ!',
+   tabs:[
+    { t:'Почему так трудно', ul:[
+     'Вы переходите от учебного контента к контенту для носителей, и это может стать <b>настоящим шоком</b>.',
+     'На начальных этапах английского прогресс идёт быстрее. Сейчас он замедлится, и будет казаться, что ничего не работает. <b>ПОВЕРЬТЕ, что работает.</b>',
+     'Одна из самых больших трудностей в том, что в контенте для носителей гораздо больше незнакомых <b>фразовых глаголов (phrasal verbs) и выражений</b>. Ничего страшного, вы к ним привыкнете, но именно это будет самым большим шоком при переходе от учебного контента к контенту для носителей.',
+     '<b>Самая большая ошибка — бросить на этом этапе.</b> Многим кажется, что они учатся уже так долго, что больше не должно быть трудно. Простите, но трудно будет и дальше!' ] },
+    { t:'Как пройти это', ul:[
+     '<b>Найдите контент, который вам нравится</b>, на любую тему, и продолжайте пробовать. Подумайте, что вы любите смотреть на родном языке, и начните смотреть это на английском.',
+     'Каждый раз, встречая новый фразовый глагол или выражение, просто <b>включите субтитры</b>, мысленно отметьте его или постарайтесь подобрать английский глагол с тем же значением — и смотрите дальше.',
+     'Старайтесь <b>не терять мотивацию</b>.',
+     'Сохраняйте оптимизм, думая о том, что вы <b>УЖЕ МОЖЕТЕ</b>! Когда-то вы только мечтали уметь то, что умеете сейчас!' ] } ] },
+  l4:{ label:'Уровень 4', cefr:'Примерно низкий B2', place:'Город',
+   focus:'Подумайте над своим ответом и своими целями и выберите следующий путь в соответствии с ними.',
+   tabs:[
+    { t:'Где вы сейчас', ul:[
+     'Вы <b>без проблем</b> понимаете Evie, когда она говорит ‘в темпе носителя’ в выпусках своего подкаста.',
+     'Вы смотрите <b>контент для носителей</b>, и у вас, возможно, есть любимые авторы. Сериалы с сюжетом (художественные) пока даются с трудом, но вы можете их смотреть, если сосредоточиться и иногда включать субтитры.',
+     'Вы можете говорить на <b>любую тему</b>, иногда допуская мелкие ошибки. Вы можете говорить и на сложные темы, требующие деликатности, нюансов или особых грамматических конструкций, но иногда вам нужно подумать.',
+     'Вы могли бы заводить друзей или работать на английском, но чувствовали бы <b>разрыв</b> между своим уровнем английского и тем, как вы выражаете мысли на родном языке. Иногда это будет вас расстраивать, а иногда вы будете довольны тем, чего достигли.',
+     'Иногда вы будете сталкиваться с темами, о которых никогда не говорили, и чувствовать настоящий пробел в словарном запасе, но вы сможете выкрутиться.' ] },
+    { t:'Что делать', p:[ 'Здесь мы описываем функциональный уровень английского. Что даётся вам трудно, а что хорошо, зависит именно от вас и вашего опыта.' ],
+     ask:'Я часто спрашиваю учеников на этом этапе: <b>увереннее ли вы чувствуете себя, говоря на академические темы или на повседневные темы и в small talk?</b> Подумайте над своим ответом и своими целями и выберите следующий путь в соответствии с ними.',
+     groups:[ { h:'Для всех направлений', ul:[
+      'Для всех направлений верно одно: нужно <b>читать, и читать ОЧЕНЬ МНОГО</b>. Читайте и вслух. Это улучшит словарный запас и грамматику, так что это очень важно!',
+      '<b>Продолжайте говорить</b>, и говорите много.' ] } ] } ] },
+  exam:{ label:'Сдать экзамен или\nдойти до C1', place:'Университет', hint:'Возможно, вы планируете сдавать экзамен B2 или C1',
+   focus:'Сосредоточьтесь на исправлении грамматики.',
+   tabs:[
+    { t:'Для кого это', p:[ 'Хотя вы можете поддерживать разговор и справляетесь во многих ситуациях, вы, возможно, всё ещё делаете много грамматических ошибок. На экзамене это будет вас тянуть вниз. Возможно, вы планируете сдавать экзамен B2 или C1.' ] },
+    { t:'Что делать', ul:[
+     '<b>Сосредоточьтесь на исправлении грамматики.</b> Записывайте себя, слушайте, как вы звучите и какие ошибки делаете, а затем целенаправленно выполняйте упражнения, чтобы их исправить. Пишите предложения, проверяйте их и так далее.',
+     '<b>Читайте старую литературу</b>, даже если она кажется немного скучной, например <i>A Christmas Carol</i>. Когда встречаете новое слово, запишите его, используйте в 3 разных предложениях и проверьте с помощью ИИ.',
+     'Используйте Coffee Hour: действительно сядьте и <b>выстройте ответы</b>, хорошо продуманные и структурированные. Проговаривайте их так, будто выступаете на экзамене. <b>Заучивайте свои тексты</b> и снова и снова используйте фразы для начала предложений (sentence openers). В курсе ‘Weekly Topics’ есть PDF с такими фразами!',
+     '<b>Продолжайте слушать</b> без субтитров. Найдите сериалы, которые даются вам с усилием, и продолжайте работать.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'Переезд в другую страну /\nразговорный английский', place:'Приморский городок', hint:'Если small talk и непринуждённые беседы даются вам труднее академического английского',
+   focus:'Сосредоточьтесь на том, чтобы говорить по-английски уверенно и дружелюбно.',
+   tabs:[
+    { t:'Для кого это', p:[
+     'Если small talk и непринуждённые беседы даются вам труднее, чем академический английский, учитесь так. Сосредоточьтесь на том, чтобы говорить по-английски уверенно и дружелюбно.',
+     'Загляните в курсы грамматики — там есть разделы о вежливости, — но в основном сосредоточьтесь на том, чтобы говорить уверенно и дружелюбно. Люди готовы простить грамматические ошибки!',
+     'Сосредоточьтесь на том, чтобы влиться в культуру и быть человеком, с которым людям приятно проводить время.' ] },
+    { t:'Что делать', ul:[
+     '<b>Изучайте культуру.</b> Узнавайте, что сейчас в тренде, и разбирайтесь в этом.',
+     '<b>Смотрите комедии</b> — юмористические шоу и стендап.',
+     '<b>Учитесь быть вежливыми и учитесь настаивать на своём.</b> Думайте о своём тоне, манере и интонации. Как носитель английского воспримет ваш язык тела?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'Деловой английский', place:'Деловой квартал', hint:'Если английский нужен вам в основном для работы',
+   focus:'Добейтесь того, чтобы чувствовать себя уверенно, когда говорите, и уметь выражать свои мысли.',
+   tabs:[
+    { t:'Для кого это', p:[
+     'Если английский нужен вам в основном, чтобы найти работу, сосредоточьтесь на ключевых словах и выражениях вашей сферы. В этом может помочь ИИ.',
+     'Не забывайте учить и разговорный английский, и small talk – это важная часть построения отношений с коллегами!',
+     'Главное — чувствовать себя уверенно, когда вы говорите, и уметь выражать свои мысли.' ] },
+    { t:'Что делать', ul:[
+     'Важен и деловой, и разговорный английский. Вам нужно нравиться людям, уметь вести small talk, ладить с людьми и быть располагающим к себе.',
+     'Также учитесь говорить <b>ясно</b> и <b>отстаивать свою точку зрения</b>.',
+     '<b>Учите простой и понятный английский.</b> Не попадайте в ловушку мысли, что вам нужна сложная лексика. Лучший деловой английский — простой и понятный. Избегайте видео, которые учат английскому ‘C1’, – на работе он не особенно ценен!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'особое внимание — тону и высоте голоса!'], ['Weekly topic', 'Отвечайте на вопросы, особенно стараясь говорить короткими предложениями и ясно. Записывайте ответы, чтобы услышать, как вы звучите!']] },
+  trop:{ label:'Уровень 5', cefr:'Примерно C1 и выше', place:'Тропический остров',
+   focus:'На этом этапе вам правда стоит просто наслаждаться тем, что вы умеете.',
+   tabs:[
+    { t:'Где вы сейчас', ul:[
+     'Вы <b>редко делаете грамматические ошибки</b>, даже когда используете более сложные конструкции.',
+     'Вы можете ответить на <b>любой вопрос на любую тему</b> и могли бы писать и публиковать на английском работы академического уровня.',
+     'Вы могли бы учиться по любой специальности и быть на равных с другими студентами.' ] },
+    { t:'Что делать', p:[
+     'На этом этапе вам правда стоит просто <b>наслаждаться тем, что вы умеете</b>.',
+     'Но если вы всё ещё хотите развиваться и бросать себе вызов, у вас, возможно, остались <b>пробелы в английском</b>, над которыми можно поработать, например:' ], ul:[
+     'Исторический английский',
+     'Английский, на котором говорят дети',
+     'Английский людей с инвалидностью или нарушениями речи',
+     'Английский групп, мало представленных в обычных СМИ (акценты рабочего класса, региональные акценты, особый язык разных этнических групп)',
+     'Фильмы до 2000 года',
+     'Сленг' ] } ] } } };
+
+L10N.tr = { name:'Türkçe', code:'tr', dir:'ltr',
+ ui:{
+  sub:'çalışma yol haritası', search:'Ada ara…  ( / )', visited:'ziyaret edildi', seen:'ziyaret edildi', wholeMap:'Tüm harita', guide:'Rehber', back:'Geri', trail:'İz:',
+  legend:'Harita açıklaması', islands:'ADALAR', routes:'ROTALAR', mmcap:'tüm harita için tıklayın',
+  focus:'Odak', aim:'Hedef', remember:'Unutma', skoolTab:'Skool’da', skoolLead:'Bu durak için Skool’un en faydalı bölümleri:',
+  onward:'İleriye giden rotalar', leading:'Buraya gelen rotalar', endPath:'Bu yolun sonu burası.', start:'Yolculuk burada başlıyor.', endMap:'Yol haritasının sonuna ulaştın. Manzaranın tadını çıkar!',
+  kind:{ level:'Ada', path:'Yol adası', storm:'Dalgalı sulardaki kayalık adacık' },
+  bySea:'tekneyle, dalgalı sulardan geçerek', byPlane:'uçakla', choose:'yolunu seç',
+  toastNew:'Yeni adaya ulaştın: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>Dalgalı sular!</b> Burada ilerleme daha yavaş hissettirir. İşe yaradığına güven.', toastAll:'<b>Tüm adaları ziyaret ettin!</b> Yol haritasının tamamını gördün.',
+  introTitle:'İngilizce Yolculuğun', introSub:'Evie’s English Club çalışma yol haritası ve çalışma planı', introLine:'Seviyeler arasında ilerlemek için her adaya tıkla.', begin:'1. Seviyeden başla', seeMap:'Tüm haritayı gör',
+  noResult:'Bu isimde bir ada yok…', cart2:'Çalışma Yol Haritası', cart3:'kırsaldan şehre',
+  keys:['bir sonraki aşamaya köprü (oklar yönü gösterir)', 'dalgalı suları tekneyle geçmek', 'çift yönlü köprü', 'uçakla gitmek'] },
+ edges:{ 'l1>l2':'Altyazısız\nİngilizce anlamak', 'l2>l3':'öğrenci içeriğinin\n%95’ini anlamak', 'l3>plat':'anadil içeriğine\ngeçiş', 'plat>l4':'Motivasyonunu\nyüksek tutmaya çalış', 'casual>trop':'Uçakla tropik\nbir adaya git', 'biz>casual':'İş İngilizcesi de günlük İngilizce de\nönemli' },
+ nodes:{
+  l1:{ label:'Seviye 1', cefr:'Yaklaşık A2', place:'Kırsal',
+   focus:'Öğrenciler için hazırlanmış içerikleri altyazısız ÇOK dinle.',
+   aim:'Altyazısız İngilizce anlamak ve anlaşılmak.',
+   tabs:[
+    { t:'Şu an neredesin', ul:[
+     'Muhtemelen okulda İngilizce öğrendin, bu yüzden en güçlü becerin büyük ihtimalle <b>okuma</b> ve İngilizce dilbilgisinin çoğunu anlayabiliyorsun.',
+     'Ancak <b>altyazı olmadan İngilizce anlamakta zorlanıyorsun</b>, altyazı ister anadilinde ister İngilizce olsun. YouTube veya Bilibili’deki İngilizce öğrencilerine yönelik videolar bile (Evie’ninkiler gibi) zor gelebilir ve altyazıyı kapatırsan izlediğinin %80’inden azını anlıyorsun.',
+     'Konuşursan, <b>basit konular hakkında basit ifadelerle</b> konuşabiliyorsun. Kendini tanıtıp nereli olduğunu söyleyebiliyorsun ve en çok ‘to go’, ‘to be’ ve ‘to like’ gibi fiillerde kendine güveniyorsun.',
+     'Konuşurken ya da dinlerken beynin çoğu zaman <b>anadilinden İngilizceye çeviri yapıyor</b>. Bu yüzden biriyle konuşurken sık sık donup kalıyorsun: karşındakinin ne dediğini anlayamıyorsun ve doğru kelimeleri bulamıyorsun.' ] },
+    { t:'Ne yapmalısın', ul:[
+     'Öğrenciler için hazırlanmış içerikleri <b>altyazısız</b> <b>ÇOK dinle</b>, duyduklarının sadece %60’ını anlasan bile. Bu aşamada bir numaralı hedefimiz, beynimizin İngilizce düşünen tarafını geliştirmek ve onu anadilimizden ayırmak. İngilizceyi altyazıyla izlemek biraz yardımcı tekerlekli bisiklete binmek gibi. İşini kolaylaştırabilir ama gerçek hayatta altyazı yok. Onlar olmadan özgüven kazanman gerekiyor! Bu çok önemli!',
+     'Günde en az 1, ideal olarak 2 saat için <b>zamanlayıcı kur</b>. <b>Altyazısız</b> dinle, çünkü sohbetlerde sana yardımcı olması için beynin İngilizce düşünen tarafını geliştirmeye odaklanıyoruz.',
+     '<b>İngilizce öğrencileri için yapılmış videolar bul</b> (içerik üreticileri listesine bak). Yemek videoları, vloglar ve oyun videoları en kolayları olacak. Bu aşamada podcast’lerden ya da sadece bir kişinin görsel hiçbir şey yapmadan konuştuğu videolardan uzak dur, çünkü bunlar daha zor.',
+     '<b>Konuşma pratiği yap</b>, ama çoğunlukla kendi kendine. Özgüven ve akıcılık kazanmaya başla. Her hafta haftalık konuları kullan ve cevaplarını yüksek sesle kendine söyle. Hatalarını fazla analiz etme ve dilbilgisini fazla dert etme – dilbilgisi o kadar önemli değil, hedefimiz donup kalmadan konuşmak.' ],
+     tip:'<b>Kendini test et:</b> ilerlemeni görmenin iyi bir yolu, öğrencilere yönelik bir podcast bulmak (benim de bir tane var), bir bölüm dinlemek ve ne kadarını anladığına bakmak. Altyazısız anladığın yüzdeyi not et. Bu çalışma planını takip et, 1 ay sonra aynı podcast’i tekrar dinle ve daha fazlasını anlayıp anlamadığına bak.' } ],
+   skool:[['Listening practice course', 'özellikle vloglar ve YouTube videoları'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Seviye 2', cefr:'Yaklaşık üst A2, alt B1', place:'Köy',
+   focus:'Dinlemeye devam et, hem de ÇOK dinle.',
+   aim:'Öğrenci içeriğinin %95’ini anlamak ve kendini onunla çok rahat hissetmek.',
+   tabs:[
+    { t:'Şu an neredesin', ul:[
+     'Bir önceki seviyeye çok benziyor ama artık İngilizce için daha fazla <b>sezgi</b> geliştiriyorsun.',
+     'Öğrenciler için yapılmış videoları <b>altyazısız yaklaşık %80</b> anlayabiliyorsun ve İngilizce öğrencilerine yönelik podcast’lerde de kendine daha çok güveniyorsun. Dikkatini verirsen onları anlayabiliyorsun.',
+     '<b>Yalnızken konuşmak</b> kolaylaşıyor ama gerçek hayatta biriyle karşılaşınca hâlâ donup kalıyorsun. Sanki beynin her şeyi unutuyor ve konuşamıyorsun.',
+     'Bu aşamada insanlarla sohbet etmek motivasyonunu çok düşürebilir.' ] },
+    { t:'Ne yapmalısın', p:[ 'Paniğe kapılma ve kesinlikle doğru yönde adımlar attığını ve çok iyi gittiğini bil.' ], ul:[
+     '<b>Dinlemeye devam et, hem de ÇOK dinle.</b> Başka şeyler yaparken bolca podcast dinle.',
+     '<b>Hâlâ dilbilgisini</b> ya da hatalarını düzeltmeyi fazla dert etme – sadece dinle, dinle, dinle.',
+     'Haftalık konu sorularını kullanarak <b>her hafta kendi kendine konuşmaya</b> devam et.',
+     'Öğrenci içeriğinin <b>%95’ini anlayana</b> ve kendini onunla çok rahat hissedene kadar devam et.' ] } ],
+   skool:[['Listening practice course', 'özellikle podcast bölümleri'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Seviye 3', cefr:'Yaklaşık üst B1', place:'Pazar kasabası',
+   focus:'Öğrenci içeriğinden daha kolay anadil içeriğine geçiş yap.',
+   aim:'Evie’nin podcast bölümlerinde ‘anadil hızında’ konuşmasını sorunsuz anlamak.',
+   tabs:[
+    { t:'Şu an neredesin', ul:[
+     'Bu aşamada <b>öğrenci içeriği senin için sorun değil</b>, altyazısız bile. İngilizce öğrenciler için kolaylaştırıldığında ya da net konuşulduğunda anlayabiliyorsun.',
+     'Biri seninle konuştuğunda anlayabiliyor ve <b>cevap verebiliyorsun</b>. Çok hata yapacaksın ve kendi kendine konuştuğundan daha kötü görünecek ama cevap verebiliyorsun.',
+     'Çoğunlukla <b>basit yapılarda</b> ve geniş/şimdiki zaman ile geçmiş zamanda kendine güveniyorsun.',
+     'Cevabını hazırladığında koşul cümleleri gibi başka zamanları da kullanabiliyorsun ama bu konsantrasyon ve hazırlık gerektiriyor ve pek doğal değil.' ] },
+    { t:'Ne yapmalısın', groups:[
+     { h:'Konuşma', ul:[
+      'Konuşma özgüvenini geliştirmeye devam etmen ve bunu gerçekten <b>daha bilinçli</b> yapmaya başlaman gerekiyor.',
+      'Kayıt yapmadan her gün kendi kendine konuşmaya devam et, ama <b>konuşmanı kaydetmeye</b> de başla.',
+      '<b>Sohbet etkinliklerimize</b> katılmayı düşün, ama kendini güvende hissetmek için muhtemelen cevaplarını önceden hazırlaman gerekecek.' ] },
+     { h:'Dinleme', ul:[
+      'Dinleme hâlâ zamanının <b>ÇOK BÜYÜK</b> bir kısmını oluşturmalı. Ancak artık öğrenci içeriğinden uzaklaşıp <b>daha kolay anadil içeriği</b> dinlemeye geçmelisin.',
+      'Flört programları gibi realite şovlar, YouTuber vlogları, makyaj rutinleri ve oyun videoları sana daha kolay gelecek.',
+      'İngilizceyle ortak kelimeleri olan bir dil konuşuyorsan (bir Roman dili gibi), belgeselleri ve bilimsel içerikleri de anlayabilirsin.',
+      'Zorlayıcı gelecek, ama öğrenci içeriğinin ötesine geçip daha karmaşık içeriklere yönelmeye çalış.' ] },
+     { h:'Okuma', ul:[
+      'Bu aşamada okumak <b>ÇOK ÖNEMLİ</b>, çünkü dilbilgini geliştirmene ve kelime dağarcığını genişletmene yardım edecek.',
+      '<i>The Curious Incident of the Dog in the Night-Time</i> gibi öğrenciler için daha kolay olan kitaplar senin için en iyisi olacak.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'Orta seviye\nplatosu', cefr:'Yaklaşık B1 ile B2 arası', place:'Dalgalı sular',
+   focus:'Hangi konuda olursa olsun sevdiğin içerikleri bul ve denemeye devam et.',
+   aim:'YAPABİLDİKLERİNE odaklanarak iyimser kal!',
+   tabs:[
+    { t:'Neden zor geliyor', ul:[
+     'Öğrenci içeriğinden anadil içeriğine geçtiğin için bu <b>büyük bir şok</b> gibi gelebilir.',
+     'İngilizcenin başlangıç aşamalarında daha hızlı ilerlersin. Bu noktada ilerleme yavaşlayacak ve hiçbir şey işe yaramıyormuş gibi hissedeceksin. <b>İşe yaradığına GÜVEN.</b>',
+     'Seni en çok zorlayacak şeylerden biri, anadil içeriğinin bilmediğin çok daha fazla <b>phrasal verb ve kalıp ifade</b> kullanması. Sorun değil, alışacaksın, ama öğrenci içeriği ile anadil içeriği arasındaki en büyük şok bu olacak.',
+     '<b>İnsanların yaptığı en büyük hata bu noktada bırakmak.</b> Birçok kişi o kadar uzun süredir çalıştığını düşünüyor ki artık zor gelmemesi gerektiğini hissediyor. Üzgünüm, zor gelmeye devam edecek!' ] },
+    { t:'Nasıl aşılır', ul:[
+     'Hangi konuda olursa olsun <b>sevdiğin içerikleri bul</b> ve denemeye devam et. Anadilinde neleri izlemekten keyif aldığını düşün ve onları İngilizce izlemeye başla.',
+     'Her yeni phrasal verb ya da ifadeyle karşılaştığında sadece <b>altyazıyı aç</b>, aklının bir köşesine not et ya da aynı anlama gelen bir İngilizce fiil düşünmeye çalış ve devam et.',
+     '<b>Motivasyonunu yüksek</b> tutmaya çalış.',
+     '<b>YAPABİLDİKLERİNE</b> odaklanarak iyimser kal! Geçmişte, şu an yapabildiklerini yapabilmeyi hayal ederdin!' ] } ] },
+  l4:{ label:'Seviye 4', cefr:'Yaklaşık alt B2', place:'Şehir',
+   focus:'Cevabını ve hedeflerini düşün, sonraki yolunu buna göre seç.',
+   tabs:[
+    { t:'Şu an neredesin', ul:[
+     'Evie’nin podcast bölümlerinde ‘anadil hızında’ konuşmasını <b>sorunsuz</b> anlayabiliyorsun.',
+     '<b>Anadil içerikleri</b> izliyorsun ve sevdiğin birkaç içerik üretici olabilir. Olay örgüsü olan diziler (kurgu) hâlâ zor, ama odaklanır ve ara sıra altyazı kullanırsan izleyebilirsin.',
+     '<b>Her konuda</b> konuşabiliyorsun, ara sıra küçük hatalarla. Hassasiyet, nüans ya da belirli dilbilgisi yapıları gerektiren karmaşık konularda da konuşabiliyorsun, ama düşünmen gerekebiliyor.',
+     'İngilizce arkadaş edinebilir ya da İngilizce çalışabilirsin, ama İngilizce seviyen ile anadilinde kendini ifade etme biçimin arasında bir <b>fark</b> hissedersin. Bazen bu seni sinirlendirecek, bazen de bulunduğun yerden memnun olacaksın.',
+     'Bazen daha önce hiç konuşmadığın konularla karşılaşacak ve orada kelime dağarcığında gerçek bir eksiklik hissedeceksin, ama bunu bir şekilde aşabiliyorsun.' ] },
+    { t:'Ne yapmalısın', p:[ 'Burada anlattığımız işlevsel bir İngilizce seviyesi. Neyde zorlandığın ya da neyde iyi olduğun sana ve geçmişine özgü olacak.' ],
+     ask:'Bu aşamadaki öğrencilere sık sık şunu sorarım: <b>akademik konularda mı, yoksa günlük konularda ve sohbette mi konuşurken kendine daha çok güveniyorsun?</b> Cevabını ve hedeflerini düşün, sonraki yolunu buna göre seç.',
+     groups:[ { h:'Tüm yollar için', ul:[
+      'Tüm yollar için geçerli olan bir şey var: <b>okumalı, hem de ÇOK okumalısın</b>. Yüksek sesle de oku. Kelime dağarcığını ve dilbilgini geliştirecek, bu yüzden çok önemli!',
+      '<b>Konuşmaya devam et</b>, hem de çok konuş.' ] } ] } ] },
+  exam:{ label:'Sınava girmek ya da\nC1’e ulaşmak', place:'Üniversite', hint:'B2 ya da C1 sınavına girmeyi planlıyor olabilirsin',
+   focus:'Dilbilgini düzeltmeye odaklan.',
+   tabs:[
+    { t:'Kimler için', p:[ 'Sohbet edebiliyor ve birçok durumda idare edebiliyor olsan da hâlâ çok dilbilgisi hatası yapıyor olabilirsin. Bu da sınav ortamında seni geri tutar. B2 ya da C1 sınavına girmeyi planlıyor olabilirsin.' ] },
+    { t:'Ne yapmalısın', ul:[
+     '<b>Dilbilgini düzeltmeye odaklan.</b> Kendini kaydet, nasıl göründüğüne ve hangi hataları yaptığına bak, sonra bunları düzeltmek için bilinçli olarak alıştırma yap. Cümleler yaz, kontrol et vb.',
+     '<i>A Christmas Carol</i> gibi biraz sıkıcı olabilecek <b>eski edebiyat eserleri oku</b>. Yeni bir kelimeyle karşılaştığında onu yaz, 3 farklı cümlede kullan ve yapay zekâyla kontrol et.',
+     'Coffee Hour’u kullan; gerçekten oturup iyi tasarlanmış ve düzenli <b>cevaplar oluştur</b>. Onları sınavda sunuyormuş gibi konuşarak pratik yap. <b>Metinleri ezberle</b> ve cümle başlangıç kalıplarını (sentence openers) tekrar tekrar kullan. ‘Weekly Topics’ kursunda cümle başlangıç kalıplarıyla ilgili bir PDF var!',
+     '<b>Dinlemeye devam et</b>, altyazısız. Seni zorlayan diziler bul ve çalışmaya devam et.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'Başka bir ülkeye taşınmak /\ngünlük İngilizce', place:'Sahil kasabası', hint:'Sohbet ve günlük konuşma sana akademik İngilizceden daha zor geliyorsa',
+   focus:'İngilizceyi kendinden emin ve samimi bir şekilde konuşabilmeye odaklan.',
+   tabs:[
+    { t:'Kimler için', p:[
+     'Sohbet ve günlük konuşma sana akademik İngilizceden daha zor geliyorsa bu şekilde çalış. İngilizceyi kendinden emin ve samimi bir şekilde konuşabilmeye odaklan.',
+     'Kibar olmakla ilgili üniteleri olan dilbilgisi kurslarına da bir göz at, ama çoğunlukla kendinden emin ve samimi konuşabilmeye odaklan. İnsanlar dilbilgisi hatalarını görmezden gelebilir!',
+     'Kültüre uyum sağlayabilmeye ve insanların yanında olmaktan keyif aldığı biri olmaya odaklan.' ] },
+    { t:'Ne yapmalısın', ul:[
+     '<b>Kültürü öğren.</b> Neyin popüler olduğunu bul ve onun hakkında bilgi edin.',
+     '<b>Komedi izle</b>: komedi dizileri ve stand-up.',
+     '<b>Hem kibar olmayı hem de ısrarcı olmayı öğren.</b> Ses tonunu, tavrını ve tonlamanı düşün. İngilizce konuşan biri beden dilini nasıl yorumlar?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'İş İngilizcesi', place:'İş merkezi', hint:'İngilizceye çoğunlukla iş bulmak için ihtiyacın varsa',
+   focus:'Konuşurken kendine güvendiğinden ve kendini ifade edebildiğinden emin ol.',
+   tabs:[
+    { t:'Kimler için', p:[
+     'İngilizceye çoğunlukla iş bulmak için ihtiyacın varsa, sektöründeki temel kelime ve ifadeleri öğrenmeye odaklan. Yapay zekâ bu konuda yardımcı olabilir.',
+     'Daha fazla günlük İngilizce ve sohbet öğrenmeyi de unutma – iş arkadaşlarınla ilişki kurmanın önemli bir parçası!',
+     'Asıl odak, konuşurken kendine güvendiğinden ve kendini ifade edebildiğinden emin olmak.' ] },
+    { t:'Ne yapmalısın', ul:[
+     'Hem iş İngilizcesi hem de günlük İngilizce önemli. Sevilmen, sohbet edebilmen, insanlarla iyi geçinmen ve sıcakkanlı olman gerekiyor.',
+     'Ayrıca nasıl <b>net</b> olunacağını ve nasıl <b>fikir savunulacağını</b> öğren.',
+     '<b>Basit ve net bir İngilizce öğren.</b> Karmaşık kelimelere ihtiyacın olduğunu düşünme tuzağına düşme. En iyi iş İngilizcesi basit ve kolay anlaşılır olandır. Sana ‘C1’ İngilizcesi öğreten videolardan uzak dur – iş yerinde pek bir değeri yok!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'özellikle ses tonu ve perdeye odaklan!'], ['Weekly topic', 'Soruları özellikle kısa cümleler kullanmaya ve net olmaya odaklanarak cevapla. Kulağa nasıl geldiğini kontrol etmek için cevaplarını kaydet!']] },
+  trop:{ label:'Seviye 5', cefr:'Yaklaşık C1 ve üzeri', place:'Tropik ada',
+   focus:'Bu aşamada gerçekten sadece yapabildiklerinin tadını çıkarmalısın.',
+   tabs:[
+    { t:'Şu an neredesin', ul:[
+     'Daha karmaşık yapılar kullanırken bile <b>nadiren dilbilgisi hatası yapıyorsun</b>.',
+     '<b>Her konuda her soruyu</b> cevaplayabiliyorsun ve İngilizce akademik kalitede makaleler yazıp yayımlayabilirsin.',
+     'Herhangi bir bölümde okuyabilir ve rekabetçi bir performans gösterebilirsin.' ] },
+    { t:'Ne yapmalısın', p:[
+     'Bu aşamada gerçekten sadece <b>yapabildiklerinin tadını çıkarmalısın</b>.',
+     'Yine de kendini geliştirmek ve zorlamak istiyorsan, İngilizcende hâlâ üzerinde çalışabileceğin bazı <b>boşluklar</b> olabilir, örneğin:' ], ul:[
+     'Tarihî İngilizce',
+     'Çocukların konuştuğu İngilizce',
+     'Engelli ya da konuşma bozukluğu olan kişilerin konuştuğu İngilizce',
+     'Ana akım medyada daha az temsil edilen grupların İngilizcesi (işçi sınıfı aksanları, bölgesel aksanlar, farklı etnik grupların kullandığı kendine özgü dil)',
+     '2000 öncesi filmler',
+     'Argo (slang)' ] } ] } } };
+
+L10N.uk = { name:'Українська', code:'uk', dir:'ltr',
+ ui:{
+  sub:'навчальна дорожня карта', search:'Знайти острів…  ( / )', visited:'відвідано', seen:'відвідано', wholeMap:'Уся карта', guide:'Гід', back:'Назад', trail:'Маршрут:',
+  legend:'Легенда карти', islands:'ОСТРОВИ', routes:'МАРШРУТИ', mmcap:'натисніть, щоб відкрити всю карту',
+  focus:'Фокус', aim:'Мета', remember:'Пам’ятайте', skoolTab:'У Skool', skoolLead:'Найкорисніші розділи Skool на цьому етапі:',
+  onward:'Куди далі', leading:'Звідки сюди ведуть шляхи', endPath:'Тут цей шлях закінчується.', start:'Звідси починається подорож.', endMap:'Ви дійшли до кінця дорожньої карти. Насолоджуйтеся краєвидом!',
+  kind:{ level:'Острів', path:'Острів-напрям', storm:'Скелястий острівець у бурхливих водах' },
+  bySea:'човном, через бурхливі води', byPlane:'літаком', choose:'оберіть свій шлях',
+  toastNew:'Новий острів: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>Бурхливі води!</b> Тут прогрес здається повільнішим. Вірте, що він є.', toastAll:'<b>Ви побували на всіх островах!</b> Ви побачили всю дорожню карту.',
+  introTitle:'Ваша подорож в англійську', introSub:'Навчальна дорожня карта та план занять Evie’s English Club', introLine:'Натискайте на острови, щоб переходити від рівня до рівня.', begin:'Почати з рівня 1', seeMap:'Переглянути всю карту',
+  noResult:'Острова з такою назвою немає…', cart2:'Дорожня карта', cart3:'із села до міста',
+  keys:['міст до наступного етапу (стрілки показують напрямок)', 'переправа через бурхливі води човном', 'міст в обидва боки', 'переліт літаком'] },
+ edges:{ 'l1>l2':'Розуміти англійську\nбез субтитрів', 'l2>l3':'розуміти 95%\nнавчального контенту', 'l3>plat':'перехід до контенту\nдля носіїв мови', 'plat>l4':'Намагайтеся не\nвтрачати мотивацію', 'casual>trop':'Летіть літаком\nна тропічний острів', 'biz>casual':'Важлива і ділова,\nі розмовна англійська' },
+ nodes:{
+  l1:{ label:'Рівень 1', cefr:'Приблизно A2', place:'Село',
+   focus:'Слухайте ДУЖЕ БАГАТО навчальних матеріалів без субтитрів.',
+   aim:'Розуміти англійську без субтитрів — і щоб вас розуміли.',
+   tabs:[
+    { t:'Де ви зараз', ul:[
+     'Найімовірніше, ви вчили англійську в школі, тож ваша найсильніша навичка — це, мабуть, <b>читання</b>, і ви розумієте багато в англійській граматиці.',
+     'Однак вам <b>важко розуміти англійську без субтитрів</b> — байдуже, рідною мовою вони чи англійською. Навіть відео для тих, хто вивчає англійську, на YouTube чи Bilibili (наприклад, відео Evie) можуть даватися важко, а якщо вимкнути субтитри, ви розумієте менше ніж 80% того, що дивитеся.',
+     'Якщо ви говорите, то можете обговорювати <b>прості теми простими фразами</b>. Ви можете представитися й сказати, звідки ви, і найвпевненіше почуваєтеся з дієсловами на кшталт ‘to go’, ‘to be’ і ‘to like’.',
+     'Коли ви говорите чи слухаєте, ваш мозок часто <b>перекладає з рідної мови</b> на англійську. Тому в розмові з іншою людиною ви часто зависаєте: не розумієте, що вам кажуть, і не можете дібрати потрібних слів.' ] },
+    { t:'Що робити', ul:[
+     '<b>Слухайте ДУЖЕ БАГАТО</b> навчальних матеріалів <b>без субтитрів</b>, навіть якщо розумієте лише 60% почутого. На цьому етапі наша головна мета — розвинути ту частину мозку, яка думає англійською, і відокремити її від рідної мови. Дивитися англійською із субтитрами — це трохи як їздити на велосипеді з додатковими колесами. Так може бути простіше, але в реальному житті субтитрів немає. Вам потрібно набратися впевненості без них! Це дуже важливо!',
+     '<b>Поставте таймер</b> щонайменше на 1 годину на день, а краще на 2. Слухайте <b>без субтитрів</b>, бо ми зосереджені на розвитку тієї частини мозку, яка думає англійською, — це допоможе вам у розмовах.',
+     '<b>Знайдіть відео, створені для тих, хто вивчає англійську</b> (дивіться список авторів). Найпростішими будуть кулінарні відео, влоги та відео про ігри. На цьому етапі уникайте подкастів і відео, де одна людина просто говорить і нічого не відбувається візуально, — вони складніші.',
+     '<b>Практикуйте мовлення</b>, але здебільшого самі із собою. Почніть набиратися впевненості й плавності. Щотижня використовуйте теми тижня й промовляйте відповіді вголос. Не аналізуйте свої помилки надто сильно й не переймайтеся надто граматикою – граматика не така вже й важлива, а наша мета — говорити й не зависати.' ],
+     tip:'<b>Перевірте себе:</b> хороший спосіб побачити прогрес — знайти подкаст для тих, хто вивчає англійську (у мене є свій), послухати один випуск і подивитися, скільки ви розумієте. Запишіть, скільки відсотків ви розумієте без субтитрів. Дотримуйтеся цього плану, а через місяць послухайте подкаст знову й перевірте, чи стали ви розуміти більше.' } ],
+   skool:[['Listening practice course', 'особливо влоги та відео на YouTube'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'Рівень 2', cefr:'Приблизно високий A2, низький B1', place:'Сільце',
+   focus:'Продовжуйте слухати — і слухайте ДУЖЕ БАГАТО.',
+   aim:'Розуміти 95% навчального контенту й почуватися з ним дуже комфортно.',
+   tabs:[
+    { t:'Де ви зараз', ul:[
+     'Це дуже схоже на попередній рівень, але тепер у вас розвивається <b>чуття до англійської</b>.',
+     'Ви розумієте відео для тих, хто вивчає англійську, <b>приблизно на 80% без субтитрів</b> і дедалі впевненіше слухаєте подкасти для тих, хто вивчає англійську. Ви розумієте їх, якщо зосередитися.',
+     'Говорити стає <b>легше, коли ви на самоті</b>, але під час зустрічі з людиною в реальному житті ви все ще зависаєте. Здається, ніби мозок усе забуває і ви не можете говорити.',
+     'На цьому етапі розмови з людьми можуть дуже демотивувати.' ] },
+    { t:'Що робити', p:[ 'Не панікуйте й знайте, що ви абсолютно точно рухаєтеся в правильному напрямку і у вас усе дуже добре виходить.' ], ul:[
+     '<b>Продовжуйте слухати — і слухайте ДУЖЕ БАГАТО.</b> Слухайте багато подкастів, поки займаєтеся іншими справами.',
+     '<b>Як і раніше, не переймайтеся надто граматикою</b> й виправленням помилок – просто слухайте, слухайте й слухайте.',
+     '<b>Продовжуйте говорити самі із собою</b> щотижня, використовуючи запитання з тем тижня.',
+     'Продовжуйте, доки не розумітимете <b>95% навчального контенту</b> й не почуватиметеся з ним дуже комфортно.' ] } ],
+   skool:[['Listening practice course', 'особливо випуски подкасту'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'Рівень 3', cefr:'Приблизно високий B1', place:'Торгове містечко',
+   focus:'Зробіть крок від навчального контенту до простішого контенту для носіїв мови.',
+   aim:'Без проблем розуміти Evie, коли вона говорить ‘у темпі носія мови’ у випусках свого подкасту.',
+   tabs:[
+    { t:'Де ви зараз', ul:[
+     'На цьому етапі <b>навчальний контент для вас не проблема</b>, навіть без субтитрів. Ви розумієте англійську, коли її спрощено для тих, хто вчиться, або вона звучить чітко.',
+     'Ви розумієте, коли з вами говорять, і <b>можете відповісти</b>. Ви робитимете багато помилок, і це звучатиме гірше, ніж коли ви говорите самі із собою, але відповісти ви можете.',
+     'Найвпевненіше ви почуваєтеся з <b>простими конструкціями</b> та з теперішнім і минулим часом.',
+     'Якщо заздалегідь підготувати відповідь, ви можете вживати й інші часи, наприклад умовні речення, але це потребує зосередженості й підготовки та звучить не дуже природно.' ] },
+    { t:'Що робити', groups:[
+     { h:'Говоріння', ul:[
+      'Вам потрібно й далі набиратися впевненості в мовленні й почати робити це <b>свідоміше</b>.',
+      'Продовжуйте щодня говорити самі із собою без запису, але також <b>почніть записувати своє мовлення</b>.',
+      'Подумайте про те, щоб долучитися до наших <b>розмовних зустрічей</b>, але, найімовірніше, вам знадобиться заздалегідь підготувати відповіді, щоб почуватися впевнено.' ] },
+     { h:'Аудіювання', ul:[
+      'Аудіювання й далі має займати <b>ВЕЛИЧЕЗНУ</b> частину вашого часу. Але тепер пора відходити від навчального контенту й слухати <b>простіший контент для носіїв мови</b>.',
+      'Реаліті-шоу (наприклад, про побачення), влоги ютуберів, відео про макіяж та про ігри будуть для вас простішими.',
+      'Якщо ваша рідна мова має багато спільних слів з англійською (наприклад, романська мова), ви, можливо, зможете розуміти й документальні фільми, і науково-популярний контент.',
+      'Це буде непросто, але намагайтеся виходити за межі навчального контенту до складніших матеріалів.' ] },
+     { h:'Читання', ul:[
+      'На цьому етапі читання <b>ДУЖЕ ВАЖЛИВЕ</b>: воно допоможе покращити граматику й розширити словниковий запас.',
+      'Найкраще вам підійдуть книжки, простіші для тих, хто вчиться, наприклад <i>The Curious Incident of the Dog in the Night-Time</i>.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'Плато\nсереднього рівня', cefr:'Приблизно між B1 і B2', place:'Бурхливі води',
+   focus:'Знайдіть контент, який вам подобається, на будь-яку тему, і продовжуйте пробувати.',
+   aim:'Зберігайте оптимізм, думаючи про те, що ви ВЖЕ ВМІЄТЕ!',
+   tabs:[
+    { t:'Чому так важко', ul:[
+     'Ви переходите від навчального контенту до контенту для носіїв мови, і це може стати <b>справжнім шоком</b>.',
+     'На початкових етапах англійської прогрес іде швидше. Тепер він сповільниться, і здаватиметься, що нічого не працює. <b>ПОВІРТЕ, що працює.</b>',
+     'Одна з найбільших складнощів у тому, що в контенті для носіїв мови набагато більше незнайомих <b>фразових дієслів (phrasal verbs) і виразів</b>. Нічого страшного, ви до них звикнете, але саме це буде найбільшим шоком під час переходу від навчального контенту до контенту для носіїв мови.',
+     '<b>Найбільша помилка — кинути на цьому етапі.</b> Багатьом здається, що вони вчаться вже так довго, що більше не має бути важко. Вибачте, але важко буде й далі!' ] },
+    { t:'Як це пройти', ul:[
+     '<b>Знайдіть контент, який вам подобається</b>, на будь-яку тему, і продовжуйте пробувати. Подумайте, що ви любите дивитися рідною мовою, і почніть дивитися це англійською.',
+     'Щоразу, коли трапляється нове фразове дієслово чи вираз, просто <b>увімкніть субтитри</b>, подумки позначте його або спробуйте дібрати англійське дієслово з тим самим значенням — і дивіться далі.',
+     'Намагайтеся <b>не втрачати мотивацію</b>.',
+     'Зберігайте оптимізм, думаючи про те, що ви <b>ВЖЕ ВМІЄТЕ</b>! Колись ви тільки мріяли вміти те, що вмієте зараз!' ] } ] },
+  l4:{ label:'Рівень 4', cefr:'Приблизно низький B2', place:'Місто',
+   focus:'Подумайте над своєю відповіддю та своїми цілями й оберіть наступний шлях відповідно до них.',
+   tabs:[
+    { t:'Де ви зараз', ul:[
+     'Ви <b>без проблем</b> розумієте Evie, коли вона говорить ‘у темпі носія мови’ у випусках свого подкасту.',
+     'Ви дивитеся <b>контент для носіїв мови</b>, і у вас, можливо, є улюблені автори. Серіали із сюжетом (художні) поки що даються важко, але ви можете їх дивитися, якщо зосередитися й іноді вмикати субтитри.',
+     'Ви можете говорити на <b>будь-яку тему</b>, іноді припускаючись дрібних помилок. Ви можете говорити й на складні теми, що потребують делікатності, нюансів чи особливих граматичних конструкцій, але інколи вам потрібно подумати.',
+     'Ви могли б заводити друзів чи працювати англійською, але відчували б <b>розрив</b> між своїм рівнем англійської та тим, як ви висловлюєте думки рідною мовою. Іноді це засмучуватиме вас, а іноді ви будете задоволені тим, чого досягли.',
+     'Іноді ви натраплятимете на теми, про які ніколи не говорили, і відчуватимете справжню прогалину в словниковому запасі, але ви зможете викрутитися.' ] },
+    { t:'Що робити', p:[ 'Тут ми описуємо функціональний рівень англійської. Що дається вам важко, а що добре, залежить саме від вас і вашого досвіду.' ],
+     ask:'Я часто запитую учнів на цьому етапі: <b>чи впевненіше ви почуваєтеся, коли говорите на академічні теми чи на повсякденні теми та в small talk?</b> Подумайте над своєю відповіддю та своїми цілями й оберіть наступний шлях відповідно до них.',
+     groups:[ { h:'Для всіх напрямів', ul:[
+      'Для всіх напрямів правильне одне: потрібно <b>читати, і читати ДУЖЕ БАГАТО</b>. Читайте й уголос. Це покращить словниковий запас і граматику, тож це дуже важливо!',
+      '<b>Продовжуйте говорити</b>, і говоріть багато.' ] } ] } ] },
+  exam:{ label:'Скласти іспит або\nдійти до C1', place:'Університет', hint:'Можливо, ви плануєте складати іспит B2 або C1',
+   focus:'Зосередьтеся на виправленні граматики.',
+   tabs:[
+    { t:'Для кого це', p:[ 'Хоча ви можете підтримувати розмову й даєте раду в багатьох ситуаціях, ви, можливо, досі робите багато граматичних помилок. На іспиті це тягтиме вас донизу. Можливо, ви плануєте складати іспит B2 або C1.' ] },
+    { t:'Що робити', ul:[
+     '<b>Зосередьтеся на виправленні граматики.</b> Записуйте себе, слухайте, як ви звучите і яких помилок припускаєтеся, а потім цілеспрямовано виконуйте вправи, щоб їх виправити. Пишіть речення, перевіряйте їх тощо.',
+     '<b>Читайте стару літературу</b>, навіть якщо вона здається трохи нудною, наприклад <i>A Christmas Carol</i>. Коли трапляється нове слово, запишіть його, вживіть у 3 різних реченнях і перевірте за допомогою ШІ.',
+     'Використовуйте Coffee Hour: справді сядьте й <b>вибудуйте відповіді</b>, добре продумані та структуровані. Промовляйте їх так, ніби виступаєте на іспиті. <b>Завчіть свої тексти</b> й знову й знову використовуйте фрази для початку речень (sentence openers). У курсі ‘Weekly Topics’ є PDF з такими фразами!',
+     '<b>Продовжуйте слухати</b> без субтитрів. Знайдіть серіали, які даються вам із зусиллям, і продовжуйте працювати.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'Переїзд до іншої країни /\nрозмовна англійська', place:'Приморське містечко', hint:'Якщо small talk і невимушені розмови даються вам важче, ніж академічна англійська',
+   focus:'Зосередьтеся на тому, щоб говорити англійською впевнено й доброзичливо.',
+   tabs:[
+    { t:'Для кого це', p:[
+     'Якщо small talk і невимушені розмови даються вам важче, ніж академічна англійська, вчіться так. Зосередьтеся на тому, щоб говорити англійською впевнено й доброзичливо.',
+     'Загляньте в курси граматики — там є розділи про ввічливість, — але здебільшого зосередьтеся на тому, щоб говорити впевнено й доброзичливо. Люди готові пробачити граматичні помилки!',
+     'Зосередьтеся на тому, щоб влитися в культуру й бути людиною, з якою іншим приємно проводити час.' ] },
+    { t:'Що робити', ul:[
+     '<b>Вивчайте культуру.</b> Дізнавайтеся, що зараз у тренді, і розбирайтеся в цьому.',
+     '<b>Дивіться комедії</b> — гумористичні шоу та стендап.',
+     '<b>Учіться бути ввічливими й учіться наполягати на своєму.</b> Думайте про свій тон, манеру й інтонацію. Як носій англійської сприйме вашу мову тіла?' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'Ділова англійська', place:'Діловий квартал', hint:'Якщо англійська потрібна вам здебільшого для роботи',
+   focus:'Подбайте про те, щоб почуватися впевнено, коли говорите, і вміти висловлювати свої думки.',
+   tabs:[
+    { t:'Для кого це', p:[
+     'Якщо англійська потрібна вам здебільшого, щоб знайти роботу, зосередьтеся на ключових словах і виразах вашої сфери. У цьому може допомогти ШІ.',
+     'Не забувайте вчити й розмовну англійську, і small talk – це важлива частина побудови стосунків із колегами!',
+     'Головне — почуватися впевнено, коли ви говорите, і вміти висловлювати свої думки.' ] },
+    { t:'Що робити', ul:[
+     'Важлива і ділова, і розмовна англійська. Вам потрібно подобатися людям, уміти вести small talk, ладнати з людьми й бути приємним у спілкуванні.',
+     'Також учіться говорити <b>чітко</b> й <b>відстоювати свою думку</b>.',
+     '<b>Учіть просту й зрозумілу англійську.</b> Не потрапляйте в пастку думки, що вам потрібна складна лексика. Найкраща ділова англійська — проста й зрозуміла. Уникайте відео, які вчать англійської ‘C1’, – на роботі вона не надто цінна!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'особлива увага — тону й висоті голосу!'], ['Weekly topic', 'Відповідайте на запитання, особливо намагаючись говорити короткими реченнями й чітко. Записуйте відповіді, щоб почути, як ви звучите!']] },
+  trop:{ label:'Рівень 5', cefr:'Приблизно C1 і вище', place:'Тропічний острів',
+   focus:'На цьому етапі вам справді варто просто насолоджуватися тим, що ви вмієте.',
+   tabs:[
+    { t:'Де ви зараз', ul:[
+     'Ви <b>рідко робите граматичні помилки</b>, навіть коли вживаєте складніші конструкції.',
+     'Ви можете відповісти на <b>будь-яке запитання на будь-яку тему</b> й могли б писати та публікувати англійською роботи академічного рівня.',
+     'Ви могли б навчатися за будь-якою спеціальністю й бути нарівні з іншими студентами.' ] },
+    { t:'Що робити', p:[
+     'На цьому етапі вам справді варто просто <b>насолоджуватися тим, що ви вмієте</b>.',
+     'Але якщо ви все ще хочете розвиватися й кидати собі виклик, у вас, можливо, залишилися <b>прогалини в англійській</b>, над якими можна попрацювати, наприклад:' ], ul:[
+     'Історична англійська',
+     'Англійська, якою говорять діти',
+     'Англійська людей з інвалідністю або порушеннями мовлення',
+     'Англійська груп, мало представлених у звичайних медіа (акценти робітничого класу, регіональні акценти, особлива мова різних етнічних груп)',
+     'Фільми до 2000 року',
+     'Сленг' ] } ] } } };
+
+L10N.ar = { name:'العربية', code:'ar', dir:'rtl',
+ ui:{
+  sub:'خريطة الطريق الدراسية', search:'ابحث عن جزيرة…  ( / )', visited:'تمت زيارتها', seen:'تمت زيارتها', wholeMap:'الخريطة كاملة', guide:'الدليل', back:'رجوع', trail:'مسارك:',
+  legend:'مفتاح الخريطة', islands:'الجزر', routes:'الطرق', mmcap:'انقر لعرض الخريطة كاملة',
+  focus:'ركّز على', aim:'الهدف', remember:'تذكّر', skoolTab:'في Skool', skoolLead:'أكثر أجزاء Skool فائدة في هذه المحطة:',
+  onward:'الطرق إلى الأمام', leading:'الطرق المؤدية إلى هنا', endPath:'هذه نهاية هذا الطريق.', start:'من هنا تبدأ الرحلة.', endMap:'لقد وصلت إلى نهاية خريطة الطريق. استمتع بالمنظر!',
+  kind:{ level:'جزيرة', path:'جزيرة مسار', storm:'جزيرة صخرية صغيرة وسط المياه الهائجة' },
+  bySea:'بالقارب، عبر المياه الهائجة', byPlane:'بالطائرة', choose:'اختر مسارك',
+  toastNew:'وصلت إلى جزيرة جديدة: <b>{name}</b> ({n}/{t})', toastStorm:'⚠ <b>مياه هائجة!</b> يبدو التقدم هنا أبطأ. ثق بأنه ينجح.', toastAll:'<b>زرت كل الجزر!</b> لقد رأيت خريطة الطريق كلها.',
+  introTitle:'رحلتك مع الإنجليزية', introSub:'خريطة الطريق وخطة الدراسة من Evie’s English Club', introLine:'انقر على كل جزيرة للتنقل بين المستويات.', begin:'ابدأ من المستوى 1', seeMap:'اعرض الخريطة كاملة',
+  noResult:'لا توجد جزيرة بهذا الاسم…', cart2:'خريطة الطريق الدراسية', cart3:'من الريف إلى المدينة',
+  keys:['جسر إلى المرحلة التالية (الأسهم تُظهر الاتجاه)', 'عبور المياه الهائجة بالقارب', 'جسر في الاتجاهين', 'السفر بالطائرة'] },
+ edges:{ 'l1>l2':'فهم الإنجليزية\nبدون ترجمة', 'l2>l3':'فهم 95% من\nمحتوى المتعلمين', 'l3>plat':'القفزة إلى\nمحتوى الناطقين الأصليين', 'plat>l4':'حاول أن تُبقي\nحماسك عاليًا', 'casual>trop':'خذ طائرة إلى\nجزيرة استوائية', 'biz>casual':'إنجليزية الأعمال والإنجليزية اليومية\nكلتاهما مهمة' },
+ nodes:{
+  l1:{ label:'المستوى 1', cefr:'تقريبًا A2', place:'الريف',
+   focus:'استمع كثيرًا جدًا إلى مواد المتعلمين بدون ترجمة.',
+   aim:'أن تفهم الإنجليزية بدون ترجمة، وأن يفهمك الآخرون.',
+   tabs:[
+    { t:'أين أنت الآن', ul:[
+     'على الأرجح درست الإنجليزية في المدرسة، لذلك أقوى مهاراتك غالبًا هي <b>القراءة</b>، وتفهم الكثير من قواعد الإنجليزية.',
+     'لكنك تجد <b>صعوبة في فهم الإنجليزية بدون ترجمة</b>، سواء كانت الترجمة بلغتك الأم أو بالإنجليزية. حتى فيديوهات متعلمي الإنجليزية على يوتيوب أو بيليبيلي (مثل فيديوهات Evie) قد تكون تحديًا، وإذا أطفأت الترجمة تفهم أقل من 80% مما تشاهده.',
+     'إذا تحدثت، تستطيع الكلام عن <b>مواضيع بسيطة بعبارات بسيطة</b>. تستطيع أن تعرّف بنفسك وتقول من أين أنت، وأكثر ما تثق به هو أفعال مثل <bdi>‘to go’</bdi> و<bdi>‘to be’</bdi> و<bdi>‘to like’</bdi>.',
+     'غالبًا ما يكون دماغك <b>يترجم من لغتك الأم</b> إلى الإنجليزية عندما تتكلم أو تستمع. لهذا تتجمّد كثيرًا عندما تتحدث مع شخص آخر: لا تفهم ما يقوله، ولا تجد الكلمات المناسبة.' ] },
+    { t:'ماذا تفعل', ul:[
+     '<b>استمع كثيرًا جدًا</b> إلى مواد المتعلمين <b>بدون ترجمة</b>، حتى لو كنت تفهم 60% فقط مما تسمعه. هدفنا الأول في هذه المرحلة هو بناء الجزء من دماغنا الذي يفكر بالإنجليزية، وفصله عن لغتنا الأم. مشاهدة الإنجليزية مع الترجمة تشبه قليلًا ركوب دراجة بعجلات مساعدة. قد تجعل الأمر أسهل، لكن لا توجد ترجمة في العالم الحقيقي. عليك أن تبني ثقتك بدونها! هذا مهم جدًا!',
+     '<b>اضبط مؤقتًا</b> لساعة واحدة يوميًا على الأقل، والأفضل ساعتان. استمع <b>بدون ترجمة</b>، لأننا نركّز على بناء الجزء من الدماغ الذي يفكر بالإنجليزية لمساعدتك في المحادثات.',
+     '<b>ابحث عن فيديوهات مصنوعة لمتعلمي الإنجليزية</b> (انظر قائمة صنّاع المحتوى). فيديوهات الطبخ والفلوقات وفيديوهات الألعاب ستكون الأسهل. في هذه المرحلة تجنّب البودكاست أو الفيديوهات التي يتكلم فيها شخص واحد دون أي شيء مرئي، لأنها أصعب.',
+     '<b>تدرّب على الكلام</b>، لكن مع نفسك في الغالب. ابدأ ببناء الثقة والطلاقة. استخدم المواضيع الأسبوعية كل أسبوع وقل إجاباتك بصوت عالٍ لنفسك. لا تحلل أخطاءك كثيرًا ولا تقلق كثيرًا بشأن القواعد – القواعد ليست بهذه الأهمية، وهدفنا أن نتكلم دون أن نتجمّد.' ],
+     tip:'<b>اختبر نفسك:</b> من الطرق الجيدة لرؤية تقدمك أن تجد بودكاست للمتعلمين (عندي واحد)، وتستمع إلى حلقة واحدة وترى كم تفهم منها. اكتب النسبة التي تفهمها بدون ترجمة. اتبع خطة الدراسة هذه، ثم استمع إلى البودكاست مرة أخرى بعد شهر وانظر إن كنت تفهم أكثر.' } ],
+   skool:[['Listening practice course', 'خصوصًا الفلوقات وفيديوهات يوتيوب'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l2:{ label:'المستوى 2', cefr:'تقريبًا A2 العالي أو B1 المنخفض', place:'القرية',
+   focus:'واصل الاستماع، واستمع كثيرًا جدًا.',
+   aim:'أن تفهم 95% من محتوى المتعلمين وتشعر بالراحة التامة معه.',
+   tabs:[
+    { t:'أين أنت الآن', ul:[
+     'هذا المستوى يشبه كثيرًا المستوى السابق، لكنك الآن تبني <b>إحساسًا أكبر بالإنجليزية</b>.',
+     'تفهم الفيديوهات المصنوعة للمتعلمين <b>بنسبة 80% تقريبًا بدون ترجمة</b>، وتزداد ثقتك مع بودكاست متعلمي الإنجليزية. تستطيع فهمها إذا ركّزت عليها.',
+     'أصبح الكلام <b>أسهل عندما تكون وحدك</b>، لكنك ما زلت تتجمّد عندما تقابل شخصًا في الحياة الواقعية. تشعر وكأن دماغك ينسى كل شيء ولا تستطيع الكلام.',
+     'قد يكون الحديث مع الناس محبطًا جدًا في هذه المرحلة.' ] },
+    { t:'ماذا تفعل', p:[ 'لا تقلق، واعلم أنك بالتأكيد تسير في الاتجاه الصحيح وأنك تبلي بلاءً حسنًا جدًا.' ], ul:[
+     '<b>واصل الاستماع، واستمع كثيرًا جدًا.</b> استمع إلى الكثير من البودكاست أثناء قيامك بأشياء أخرى.',
+     '<b>لا تقلق كثيرًا بشأن القواعد</b> بعد، ولا بشأن تصحيح أخطائك – فقط استمع، واستمع، واستمع.',
+     '<b>واصل الكلام مع نفسك</b> كل أسبوع، باستخدام أسئلة المواضيع الأسبوعية.',
+     'استمر حتى تفهم <b>95% من محتوى المتعلمين</b> وتشعر بالراحة التامة معه.' ] } ],
+   skool:[['Listening practice course', 'خصوصًا حلقات البودكاست'], ['Weekly topic course'], ['Shadowing and pronunciation course']] },
+  l3:{ label:'المستوى 3', cefr:'تقريبًا B1 العالي', place:'بلدة السوق',
+   focus:'انتقل من محتوى المتعلمين إلى محتوى الناطقين الأصليين الأسهل.',
+   aim:'أن تفهم Evie وهي تتكلم ‘بسرعة الناطقين الأصليين’ في حلقات البودكاست دون أي مشكلة.',
+   tabs:[
+    { t:'أين أنت الآن', ul:[
+     'في هذه المرحلة <b>محتوى المتعلمين ليس مشكلة</b> بالنسبة لك، حتى بدون ترجمة. تفهم الإنجليزية عندما تكون مبسّطة للمتعلمين أو منطوقة بوضوح.',
+     'تفهم من يتحدث إليك و<b>تستطيع الرد</b>. سترتكب أخطاء كثيرة، وسيبدو كلامك أسوأ مما هو عندما تتكلم مع نفسك، لكنك تستطيع الإجابة.',
+     'تثق غالبًا في <b>التراكيب البسيطة</b> وفي استخدام زمن المضارع والماضي.',
+     'عندما تحضّر إجابتك، تستطيع استخدام أزمنة أخرى أيضًا، مثل الجمل الشرطية، لكن ذلك يتطلب تركيزًا وتحضيرًا ولا يكون طبيعيًا جدًا.' ] },
+    { t:'ماذا تفعل', groups:[
+     { h:'التحدث', ul:[
+      'عليك أن تواصل بناء ثقتك في الكلام، وأن تبدأ بفعل ذلك <b>بشكل مقصود أكثر</b>.',
+      'واصل الكلام مع نفسك يوميًا دون تسجيل، لكن <b>ابدأ أيضًا بتسجيل كلامك</b>.',
+      'فكّر في الانضمام إلى <b>فعاليات المحادثة</b> لدينا، لكنك على الأرجح ستحتاج إلى تحضير إجاباتك مسبقًا لتشعر بالثقة.' ] },
+     { h:'الاستماع', ul:[
+      'يجب أن يبقى الاستماع جزءًا <b>كبيرًا جدًا</b> من وقتك. لكن الآن عليك أن تبتعد عن محتوى المتعلمين وتستمع بدلًا منه إلى <b>محتوى الناطقين الأصليين الأسهل</b>.',
+      'برامج الواقع مثل برامج المواعدة، وفلوقات اليوتيوبرز، وروتينات المكياج، وفيديوهات الألعاب ستكون أسهل بالنسبة لك.',
+      'إذا كنت تتحدث لغة تشترك في كلمات كثيرة مع الإنجليزية (مثل اللغات الرومانسية)، فقد تتمكن من فهم الأفلام الوثائقية والمحتوى العلمي أيضًا.',
+      'سيبدو هذا تحديًا، لكن حاول أن تتجاوز محتوى المتعلمين إلى محتوى أكثر تعقيدًا.' ] },
+     { h:'القراءة', ul:[
+      'القراءة في هذه المرحلة <b>مهمة جدًا</b>، لأنها ستساعدك على تحسين قواعدك وتوسيع مفرداتك.',
+      'الكتب الأسهل للمتعلمين، مثل <i>The Curious Incident of the Dog in the Night-Time</i>، ستكون الأفضل لك.' ] } ] } ],
+   skool:[['Weekly topic'], ['Book Club'], ['Native speed podcasts'], ['Shadowing and pronunciation']] },
+  plat:{ label:'هضبة\nالمستوى المتوسط', cefr:'تقريبًا بين B1 وB2', place:'المياه الهائجة',
+   focus:'جد محتوى تستمتع به، في أي موضوع، واستمر في المحاولة.',
+   aim:'ابقَ متفائلًا بالتركيز على ما تستطيع فعله!',
+   tabs:[
+    { t:'لماذا يبدو صعبًا', ul:[
+     'لأنك تنتقل من محتوى المتعلمين إلى محتوى الناطقين الأصليين، قد يكون هذا <b>صدمة كبيرة</b>.',
+     'في المراحل الأولى من تعلم الإنجليزية تتقدم بسرعة أكبر. في هذه المرحلة سيكون التقدم أبطأ، وستشعر أن لا شيء ينجح. <b>ثق أنه ينجح.</b>',
+     'من أكثر الأشياء صعوبة عليك أن محتوى الناطقين الأصليين يستخدم الكثير من <b>الأفعال المركبة (phrasal verbs) والتعابير</b> التي لا تعرفها. لا بأس، ستعتاد عليها، لكن هذه ستكون أكبر صدمة بين محتوى المتعلمين ومحتوى الناطقين الأصليين.',
+     '<b>أكبر خطأ يرتكبه الناس هو التوقف عند هذه النقطة.</b> كثيرون يشعرون أنهم يدرسون منذ وقت طويل لدرجة أنه لا ينبغي أن يكون الأمر صعبًا بعد الآن. آسفة، سيبقى صعبًا!' ] },
+    { t:'كيف تعبرها', ul:[
+     '<b>جد محتوى تستمتع به</b>، في أي موضوع، واستمر في المحاولة. فكّر في المحتوى الذي تستمتع به بلغتك الأم وابدأ بمشاهدته بالإنجليزية.',
+     'في كل مرة تصادف فيها فعلًا مركبًا أو تعبيرًا جديدًا، فقط <b>شغّل الترجمة</b>، أو دوّنه في ذهنك، أو حاول أن تفكر في فعل إنجليزي يؤدي المعنى نفسه، ثم تابع.',
+     'حاول أن تُبقي <b>حماسك عاليًا</b>.',
+     'ابقَ متفائلًا بالتركيز على ما <b>تستطيع</b> فعله! في الماضي كنت ستحلم بأن تستطيع فعل ما تستطيع فعله الآن!' ] } ] },
+  l4:{ label:'المستوى 4', cefr:'تقريبًا B2 المنخفض', place:'المدينة',
+   focus:'فكّر في إجابتك وفي أهدافك، واختر مسارك التالي بناءً عليها.',
+   tabs:[
+    { t:'أين أنت الآن', ul:[
+     'تفهم Evie وهي تتكلم ‘بسرعة الناطقين الأصليين’ في حلقات البودكاست <b>دون أي مشكلة</b>.',
+     'تشاهد <b>محتوى الناطقين الأصليين</b>، وقد يكون لديك بعض صنّاع المحتوى المفضلين. المسلسلات التي لها حبكة (الخيالية) ما زالت تحديًا، لكنك تستطيع مشاهدتها إذا ركّزت واستخدمت الترجمة أحيانًا.',
+     'تستطيع التحدث في <b>أي موضوع</b>، مع أخطاء بسيطة من حين لآخر. تستطيع أيضًا التحدث في مواضيع معقدة تتطلب حساسية أو دقة في المعنى أو تراكيب نحوية معينة، لكن قد يتطلب ذلك منك التفكير.',
+     'تستطيع تكوين صداقات أو العمل بالإنجليزية، لكنك ستشعر بـ<b>فجوة</b> بين مستواك في الإنجليزية وطريقة تعبيرك بلغتك الأم. أحيانًا سيحبطك هذا، وأحيانًا ستكون سعيدًا بما وصلت إليه.',
+     'أحيانًا ستصادف مواضيع لم تتحدث عنها من قبل، وستشعر بنقص حقيقي في مفرداتك فيها، لكنك تستطيع أن تتدبّر الأمر.' ] },
+    { t:'ماذا تفعل', p:[ 'ما نصفه هنا هو مستوى عملي من الإنجليزية. ما تجده صعبًا أو ما تجيده سيكون خاصًا بك وبتجربتك.' ],
+     ask:'غالبًا ما أسأل المتعلمين في هذه المرحلة: <b>هل تشعر بثقة أكبر عند الحديث في المواضيع الأكاديمية، أم في المواضيع اليومية والدردشة الخفيفة؟</b> فكّر في إجابتك وفي أهدافك، واختر مسارك التالي بناءً عليها.',
+     groups:[ { h:'لكل المسارات', ul:[
+      'شيء ينطبق على كل المسارات: يجب أن <b>تقرأ، وتقرأ كثيرًا جدًا</b>. اقرأ بصوت عالٍ أيضًا. سيحسّن ذلك مفرداتك وقواعدك، لذلك هو مهم جدًا!',
+      '<b>واصل الكلام</b>، وتكلّم كثيرًا.' ] } ] } ] },
+  exam:{ label:'اجتياز امتحان أو\nالوصول إلى C1', place:'الجامعة', hint:'ربما تخطط لاجتياز امتحان B2 أو C1',
+   focus:'ركّز على تصحيح قواعدك.',
+   tabs:[
+    { t:'لمن هذا المسار', p:[ 'مع أنك تستطيع المحادثة وتدبير أمورك في مواقف كثيرة، قد تظل ترتكب أخطاء نحوية كثيرة. هذا سيعيقك في سياق الامتحان. ربما تخطط لاجتياز امتحان B2 أو C1.' ] },
+    { t:'ماذا تفعل', ul:[
+     '<b>ركّز على تصحيح قواعدك.</b> سجّل صوتك وانظر كيف يبدو كلامك وما الأخطاء التي ترتكبها، ثم قم بتمارين مقصودة لتصحيحها. اكتب جملًا، وراجعها، وهكذا.',
+     '<b>اقرأ أدبًا قديمًا</b> قد يكون مملًا بعض الشيء، مثل <i>A Christmas Carol</i>. عندما تظهر كلمة جديدة، اكتبها واستخدمها في 3 جمل مختلفة، ثم راجعها باستخدام الذكاء الاصطناعي.',
+     'استخدم Coffee Hour واجلس فعلًا <b>لبناء إجابات</b> مصممة جيدًا ومنظمة. تدرّب على قولها كأنك تقدّمها في امتحان. <b>احفظ النصوص</b> وكرّر استخدام عبارات بدء الجمل (sentence openers). يوجد ملف PDF لعبارات بدء الجمل في دورة <bdi>‘Weekly Topics’</bdi>!',
+     '<b>واصل الاستماع</b>، بدون ترجمة. جد مسلسلات تتحداك واستمر في العمل.' ] } ],
+   skool:[['Weekly topics'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book Club']] },
+  casual:{ label:'الانتقال إلى بلد آخر /\nالإنجليزية اليومية', place:'البلدة الساحلية', hint:'إذا كانت الدردشة والأحاديث اليومية أصعب عليك من الإنجليزية الأكاديمية',
+   focus:'ركّز على أن تتحدث الإنجليزية بثقة وبطريقة ودودة.',
+   tabs:[
+    { t:'لمن هذا المسار', p:[
+     'إذا كانت الدردشة الخفيفة والأحاديث اليومية أصعب عليك من الإنجليزية الأكاديمية، فادرس بهذه الطريقة. ركّز على أن تتحدث الإنجليزية بثقة وبطريقة ودودة.',
+     'ألقِ نظرة على دورات القواعد، ففيها وحدات عن التهذيب في الكلام، لكن ركّز في الغالب على أن تتحدث بثقة وبطريقة ودودة. الناس يتغاضون عن الأخطاء النحوية!',
+     'ركّز على أن تندمج في الثقافة، وأن تكون شخصًا يستمتع الناس بصحبته.' ] },
+    { t:'ماذا تفعل', ul:[
+     '<b>تعرّف على الثقافة.</b> اكتشف ما هو رائج وتعرّف عليه.',
+     '<b>شاهد الكوميديا</b>: البرامج الكوميدية والستاند أب كوميدي.',
+     '<b>تعلّم كيف تكون مهذبًا وكيف تكون حازمًا وملحًّا.</b> فكّر في نبرتك وأسلوبك وتنغيم صوتك. كيف سيفسّر متحدث الإنجليزية لغة جسدك؟' ] } ],
+   skool:[['Weekly topic'], ['Shadowing & Pronunciation'], ['Advanced grammar course'], ['Book club']] },
+  biz:{ label:'إنجليزية الأعمال', place:'حي الأعمال', hint:'إذا كنت تحتاج الإنجليزية أساسًا للحصول على وظيفة',
+   focus:'تأكد من أنك تشعر بالثقة عند الكلام وأنك تستطيع التعبير عن نفسك.',
+   tabs:[
+    { t:'لمن هذا المسار', p:[
+     'إذا كنت تحتاج الإنجليزية أساسًا للحصول على وظيفة، فركّز على تعلّم الكلمات والتعابير الأساسية في مجالك. يمكن للذكاء الاصطناعي أن يساعدك في ذلك.',
+     'لا تنسَ أن تتعلم أيضًا المزيد من الإنجليزية اليومية والدردشة الخفيفة – فهي جزء أساسي من بناء العلاقات مع الزملاء!',
+     'التركيز الأساسي هو أن تتأكد من أنك تشعر بالثقة عند الكلام وأنك تستطيع التعبير عن نفسك.' ] },
+    { t:'ماذا تفعل', ul:[
+     'إنجليزية الأعمال والإنجليزية اليومية كلتاهما مهمة. عليك أن تكون محبوبًا، وأن تجيد الدردشة الخفيفة، وأن تنسجم مع الناس، وأن تكون ودودًا.',
+     'تعلّم أيضًا كيف تكون <b>واضحًا</b> وكيف <b>تدافع عن رأيك</b>.',
+     '<b>تعلّم إنجليزية بسيطة وواضحة.</b> لا تقع في فخ الاعتقاد بأنك تحتاج إلى مفردات معقدة. أفضل إنجليزية للأعمال هي البسيطة والسهلة الفهم. تجنّب الفيديوهات التي تعلّمك إنجليزية <bdi>‘C1’</bdi> – فهي ليست ذات قيمة في مكان العمل!' ] } ],
+   skool:[['Advanced grammar course'], ['Shadowing & pronunciation', 'ركّز خصوصًا على النبرة وطبقة الصوت!'], ['Weekly topic', 'أجب عن الأسئلة مع التركيز خصوصًا على استخدام جمل قصيرة وأن تكون واضحًا. سجّل إجاباتك لتسمع كيف يبدو كلامك!']] },
+  trop:{ label:'المستوى 5', cefr:'تقريبًا C1 وما فوق', place:'الجزيرة الاستوائية',
+   focus:'في هذه المرحلة، عليك فعلًا أن تستمتع فقط بما تستطيع فعله.',
+   tabs:[
+    { t:'أين أنت الآن', ul:[
+     '<b>نادرًا ما ترتكب أخطاء</b> نحوية، حتى عند استخدام تراكيب أكثر تعقيدًا.',
+     'تستطيع الإجابة عن <b>أي سؤال في أي موضوع</b>، ويمكنك كتابة أوراق بمستوى أكاديمي ونشرها بالإنجليزية.',
+     'يمكنك دراسة أي تخصص جامعي والأداء فيه بمستوى تنافسي.' ] },
+    { t:'ماذا تفعل', p:[
+     'في هذه المرحلة، عليك فعلًا أن <b>تستمتع فقط بما تستطيع فعله</b>.',
+     'لكن إذا كنت ما زلت ترغب في التطور وتحدي نفسك، فقد تكون لديك بعض <b>الثغرات في إنجليزيتك</b> التي يمكنك العمل عليها، مثل:' ], ul:[
+     'الإنجليزية التاريخية',
+     'الإنجليزية التي يتحدثها الأطفال',
+     'الإنجليزية التي يتحدثها أشخاص من ذوي الإعاقة أو ممن لديهم صعوبات في النطق',
+     'إنجليزية الفئات الأقل تمثيلًا في وسائل الإعلام المعتادة (لهجات الطبقة العاملة، اللهجات المحلية، اللغة الخاصة بمجموعات عرقية مختلفة)',
+     'أفلام ما قبل عام 2000',
+     'العامية (slang)' ] } ] } } };
+
 
 
 const SIZES = {
